@@ -1,484 +1,12 @@
 {
   "version": 1,
   "cards": {
-    "KGR-078|acb3343682278d9da8207e810e741f6daa560ca2bcf04cacc5f820e1ec0866a4": {
-      "code": "KGR-078",
-      "revision": "acb3343682278d9da8207e810e741f6daa560ca2bcf04cacc5f820e1ec0866a4",
+    "SLC-013|f6148551995a25fbcf59a8542da7679a2e6ed3d660c375ad0a223690d3cbff31": {
+      "code": "SLC-013",
+      "revision": "f6148551995a25fbcf59a8542da7679a2e6ed3d660c375ad0a223690d3cbff31",
       "facts": {
         "chargeValue": {
-          "f1b0d185954002d199fa5dda8f5ac1a3add7a4b3f4cecc249199e4fee6604bf5": {
-            "value": 1
-          },
-          "c23182322c6d1866c91b57481b3a3d92c23a17b274afedffb0cdd17aa5c653eb": {
-            "value": 1
-          },
-          "44c4c9cbb6533d1a7ab14f51ea4719daf10b892d949b5bb166eb78c181c923dd": {
-            "value": 1
-          },
-          "56b62ffc2e847babfc1709f6428b63fdd844c049245bdbf98ccf577112c42b11": {
-            "value": 1
-          },
-          "09e577e6c47428f58343414519e5dfd23c09b2900439e3b5c47028c890ba7463": {
-            "value": 1
-          },
-          "94131367c39e3b43ee32db6fd4216aae2b067f79027e31b415cb48c3c5feb75b": {
-            "value": 1
-          },
-          "deac6b91bf56d2fb032ef2a45b24a9995b2be713a46c75353186bbf84ac3e067": {
-            "value": 1
-          },
-          "1f433e2a6f873c9caebbe221ff83674030416f81e9d7ff3e8b30a4c0b6234853": {
-            "value": 1
-          }
-        },
-        "summonCost": {
-          "557a62707505da5986ded3df779812af2b23f3ef4806673ff00e731b9107dc7a": {
-            "value": 2
-          }
-        }
-      }
-    },
-    "KGR-054|4da7affc0e36083d926d1c34d1509c5adb1e1962a63ef79a10cc5c580faf6f28": {
-      "code": "KGR-054",
-      "revision": "4da7affc0e36083d926d1c34d1509c5adb1e1962a63ef79a10cc5c580faf6f28",
-      "facts": {
-        "summonCost": {
-          "d91422677a90bfcd66d9db5c3c8af6e4d8d47c62f65fafb2e396df441983dd5c": {
-            "value": 1
-          },
-          "36b335376772b4451bf8e3b733753ada2aea670c316f8a7da04a2973d5e0d9bd": {
-            "value": 1
-          }
-        },
-        "skill:0": {
-          "98875c22646319b8652509b291ecb038a3875eaaaab66c9d96d1c525d647a291": {
-            "value": 70,
-            "name": "First Cut"
-          }
-        },
-        "maxHp": {
-          "0c49c92bd091a15e51b217fe2f772022ee6d0201b3758750be5c35a5c52770ad": {
-            "value": 70
-          },
-          "fe31aee3777721bee5e00373c3c0141ea8b778fd8a43e3cd4a43354a898d047a": {
-            "value": 70
-          }
-        },
-        "chargeValue": {
-          "63994b278c2f65d59f05beeb44a86a53cce95ce8cc6ead0847852f7fb545e43e": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-031|cfbe21c9c0b1853d16d83de37126680606103a777b3c1899c54d9356bf41cdfe": {
-      "code": "OSH-031",
-      "revision": "cfbe21c9c0b1853d16d83de37126680606103a777b3c1899c54d9356bf41cdfe",
-      "facts": {
-        "chargeValue": {
-          "9c7d874710acd949502fadb21d04cd21233a464ccb99e0b3160ac1b23e382b99": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-016|1c8f3e595471c897107a4058463ef3f3a3c9aef9a09b3d872427c3c9d6e90a22": {
-      "code": "OSH-016",
-      "revision": "1c8f3e595471c897107a4058463ef3f3a3c9aef9a09b3d872427c3c9d6e90a22",
-      "facts": {
-        "summonCost": {
-          "136a1000a07a0416714674832c6882770f77d6b3be6a422d64e3021b03b9ebd6": {
-            "value": 1
-          },
-          "d6cca3d048e8a10b8069b728af29889bd59ed90b80a81c59bc81d78f0e5b0ee5": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "b0b4d14e9112d117044c41a27a062aebb37e1a7ba205a571d6375a509d0049ea": {
-            "value": 70
-          },
-          "683f2afe950b949a4113deed8a60573cd78de1f8060d6577fef3a4521f69b16a": {
-            "value": 70
-          }
-        },
-        "skill:0": {
-          "9df1e5f8d5a0ec4193860b33afbb7bb275801d0522b9a450e4cf2a677df3f5cd": {
-            "value": 60,
-            "name": "Dino Chomp"
-          }
-        }
-      }
-    },
-    "KGR-009|c891533712d8b5c89afdf5360f48ff95cf147a1bc0462795b248f308f43c70e7": {
-      "code": "KGR-009",
-      "revision": "c891533712d8b5c89afdf5360f48ff95cf147a1bc0462795b248f308f43c70e7",
-      "facts": {
-        "chargeValue": {
-          "5e5fdbfcc1180c18ee0d438c59acad31e4f686947c6cffd1f9b6ee3fb0d63548": {
-            "value": 1
-          },
-          "d432cf513d8bb278694c034fa6921237eb273fe41eeb426c13de34393f7a9842": {
-            "value": 1
-          },
-          "dddb25c892fd0ecacc19c5c85840359d40e490c455272cae87a7c6f97a70aa49": {
-            "value": 1
-          },
-          "cfbaad0b55a596e37173e03d606aebcf0c4a1e122d6aa8263edcdf5f06a3a09f": {
-            "value": 1
-          }
-        },
-        "summonCost": {
-          "f2396f549451457b199a165bc540b25adfd17f71ab61ea017134c69bf978be05": {
-            "value": 2
-          },
-          "5b5340c1cd4efee3345e81867b0b2bd5b0effef57da19bff604bc1b558bfca54": {
-            "value": 2
-          },
-          "8a234faf20822da0263150013ce1103280f6ee94038603d5356d7f219ddd82f0": {
-            "value": 2
-          },
-          "2d9ffbe898206d1672686a9ed7ec28174e48bb7e036fbad3e544dc47594180b7": {
-            "value": 2
-          },
-          "81c5cbe51281921aadc8aa37d17d113a8c0159178c312d2a3dfe7fd19c066bdb": {
-            "value": 2
-          },
-          "53b950730eff61e16d9e967bafcc90bece3479525ab5162d1a04a102edba7ef1": {
-            "value": 2
-          },
-          "a0d01f08fbfc63a2805d98edfb780fe12ad796991cacbe8b63b06e9ef5fade9c": {
-            "value": 2
-          },
-          "771a60786aa8d017d19119db942ee724f1f60df1ec7675c8c12d6f84505ed786": {
-            "value": 2
-          },
-          "3e0f0fdf96a97dfa1b1bba5458543dc4f1a93b55f1169a87702a6961f1a25458": {
-            "value": 2
-          }
-        },
-        "skill:0": {
-          "d7ba1a9ae91734a8f48966e1c0be58bec5b681dca496ef9736b8f58bf105c971": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "39ba716ea5e3cb2f06c0fff0c5a437cfd0a08f2adee9c7ad1b997118e06c107e": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "28d6171b07da8c4b8f2d8dd78bd2189a2f18f1db7d03e227e91a8e703c58c0b9": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "c1223b242f1f1183b9c08a33d8da88383d25f3d2707bf5b722deb3f0c57b3536": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "f71ad85280a606df60fc943fa9175c8280fcb7f23cd1421de488a7cfbab5fdcf": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "81263d53532b7b985b72fc99cfb3859362daffcfd151e96d182e8e4419e601c0": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "d1208742d91fe71f2939b9a8bab8ab718604ce946cab186ef2b3596411214207": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "52d81fb241e44d4bd43f2d68c7c7bdfbd7475d0d2479d02eca1f94480113f4f3": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "9a3db9d0ecb33e250c378df502b859f912598a26d2e8895da24595000da252de": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "b56bb0cd433de659aabc1484cca7444959a141929fad08c99f48fead6856d4b3": {
-            "value": 80,
-            "name": "Sun Arc"
-          }
-        },
-        "maxHp": {
-          "11888c4537ae4c69fb5ec4d7efa6c4194cae739761d8922d36270190c0f56e97": {
-            "value": 80
-          }
-        }
-      }
-    },
-    "KGR-010|583f88e3b9d8f6b135295bdafd1acb785fbd64b1da0565864a0b82511bcea425": {
-      "code": "KGR-010",
-      "revision": "583f88e3b9d8f6b135295bdafd1acb785fbd64b1da0565864a0b82511bcea425",
-      "facts": {
-        "summonCost": {
-          "e65fa311baf2ee8e57e63ed1c959c56ace789e062e4a762bed5e761c0283741f": {
-            "value": 2
-          },
-          "65aefb344d34dca93cc1c896900de032a1b5ae6f1bcee367a113c98d8e7e625b": {
-            "value": 2
-          },
-          "74dd673f844f7e99affa58aa0cd0477954ee0ca7b2c719fe4296e7212da33efe": {
-            "value": 2
-          },
-          "42bd2972c343a18c7ab7e0d5014e10dd82b6e77000ae888b710cbd27fbd7352d": {
-            "value": 2
-          },
-          "5d319c4a34e1a66687b5e37bd50893823d3e6165af23d705d55b1331517e2da8": {
-            "value": 2
-          },
-          "458384f871a5057722a70e84ff6db526e75627d26864464ea8bf3c3c7f7244a5": {
-            "value": 2
-          },
-          "0e3fbba19297395a875cc91629106a97742fd89547a867def529729f9695c54d": {
-            "value": 2
-          },
-          "8000909e3bd09565de9a7f3373399ad6435a646f2819ad304ac3a938c671a42d": {
-            "value": 2
-          },
-          "69753f6fc02620a1773c85b1b729218133f9d9dff050ad8f7e29cf164f8ac6ff": {
-            "value": 2
-          },
-          "7b5cc17491f09dbd06367facdd64644684a0bee33b9220ec3962b1f6236fbf9a": {
-            "value": 2
-          },
-          "fd2381ea2ce437c694a9dc06349054dffa7b2eb2b355d6fbe2eb35a55a4b3bfa": {
-            "value": 2
-          },
-          "be285bf5dfa859f99ed939ff68965340ab97b9f474fe429f5ad91b6419dbaac9": {
-            "value": 2
-          }
-        },
-        "skill:0": {
-          "dd4d722fbc9c3bf3ac8f31ba74aca26506dd5460870dcf745270750f3a6660de": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "ec4038cc5266a1695ff9cb506ac62f36ea7286f7ac631580357effca413fd27b": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "b78d8af0e978d52eec9674296bafb85875b16ea0aafa33a2f146abd959c9212d": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "8df81a2222a39122f49ef69394bbdfdcd8920693e7786146bbcf04fb6c7618a3": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "f9049d4205159f0904c1ef3d6164499d71cd2441a7c5fc0384825c68e5134994": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "c9aefc7cc97389bb8c8aee7fcb95ce70d28a36af5c6b53ff666254641a5a0663": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "803cf8afc5624b7c8101092f85d24ac5e0b5a69c321bf9b7a030025356749dc5": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "411f9cd7c6953d6ef62abd026577a27f6588b76f7ee45ccc0a6d6069820f3b42": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "935baf60e32f29b17f049782cb5068632036148316d48442eab70d3e1bab8e9f": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "e34a91483a0273123964f6780e6d0a526efd13a2acd5f6a61b96530b67bfa605": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "03aaef17f5af06736e372ae9ddac46d31ea4a2545b0f9fb4b46a28a34d66f706": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "7158ede926aa50f24dae81f71b553caff77918956097f4eaab90083cb986a382": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "8fbf57d7b4d9518482f1aa5ab571cfd291ebe1608c16da72b11155fb8f7a3c15": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "f18db3ffaa8fb2f7ee742e5ec4beaec0bf71ebcad963870113a76cf05b97b161": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "58a917ecd1aace5aa9997a3f75f7b874faf17bc1c16de077377cd04aa94847a5": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "ed743cffb0aab2d8f7b572e36439ad9c64de1d5859ea2ffaec7eeddbfa8a3777": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "73e5a253a4915b5e56df9f81bffdbafc93e5964f5a7a91713c656cdef6a380bd": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "595196322dd048c9cf67e69e6f922192e01bbdf1fe0dbd0669180060aef6c184": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "4629e73d94f53de9ae21a4397a2b1359b869a139f8070c2db1f027e926f28896": {
-            "value": 80,
-            "name": "Sun Arc"
-          },
-          "3ef11ba01dd19d70994449f338a28f90fd9c53f5fc75a626131632fe926bf5ad": {
-            "value": 80,
-            "name": "Sun Arc"
-          }
-        },
-        "chargeValue": {
-          "cc3bdcb3768640cbc4a104a64b129f7c4f9229a5ac798cb812fec6609ae0e10a": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "62f8d7d51e6220261ef856e4fa4d1b1c67348521bc3b8545d6cff347eafe3dac": {
-            "value": 80
-          },
-          "d155f3026b41401bc0d169e8158ba4ca717a0c799299547e752d87d537afeeca": {
-            "value": 80
-          }
-        }
-      }
-    },
-    "OSH-029|e8d0786da4e538e11fa0710162932ef27006e4e95a537d3d5e9c92728c90d8ed": {
-      "code": "OSH-029",
-      "revision": "e8d0786da4e538e11fa0710162932ef27006e4e95a537d3d5e9c92728c90d8ed",
-      "facts": {
-        "chargeValue": {
-          "fa35a1f4860a306991981a5fc4fcc3c11b1de4c2acac09cd9b7a7b253c803be5": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-088|45f20dcccdab5bafb517c6ee5f61d97c0df979e5b26d909a964905a44bd6af47": {
-      "code": "OSH-088",
-      "revision": "45f20dcccdab5bafb517c6ee5f61d97c0df979e5b26d909a964905a44bd6af47",
-      "facts": {
-        "summonCost": {
-          "d60d5982eee2151c2c6a5f785fdc7fde5b5d619fe76a9148fd9f2378a676b8cd": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "KGR-020|f6c8e04bd34ca00c3582641c11e893be795ab1c9c0c305c144bdabed6c25db95": {
-      "code": "KGR-020",
-      "revision": "f6c8e04bd34ca00c3582641c11e893be795ab1c9c0c305c144bdabed6c25db95",
-      "facts": {
-        "summonCost": {
-          "d3c506fa42761862906264b998cb38a6bc7afc6339dcdc134dae7a56c4dc88d7": {
-            "value": 1
-          },
-          "a35a9665bb5cf35fd210fb2933b92c492da2e6f931d57b8ff02bf93332ba0a33": {
-            "value": 1
-          },
-          "ff49584a7ad033916d7ef3d432e38de051d07972db54386947d1d1bfaac5ee9e": {
-            "value": 1
-          },
-          "109d84da4a73725921263fea138a6dbfdacdbda39e18f24390201f5b6f7e8c69": {
-            "value": 1
-          },
-          "71394686d6378ef29c7eaa94ba80fea4d97e7a3388a5d66c4417e8fd64f31a30": {
-            "value": 1
-          },
-          "da19efcbe1a17c82125610c26678c600fdaa4a4bdd0f25f1c5d6014cc5354cfb": {
-            "value": 1
-          },
-          "f9947d701e3d8e5daac3555f6569a6bd799830c7bee1962ee3ef5d786107af4f": {
-            "value": 1
-          },
-          "3b48f03164a730385851d9a7de068d1015bd270dd29d87b0ac995220b9492635": {
-            "value": 1
-          },
-          "db7338cd08896878e76da6383546c35a4213368cd78e63667161dfd8c051782a": {
-            "value": 1
-          },
-          "cfa6f0534c9235921c6acc0024c8f9ba610ea538c47e3796e8194c380b64e5bc": {
-            "value": 1
-          },
-          "621d01590fd291a61ab34085f1823491c04e7c2b2acfa3257ebfba96d1966c25": {
-            "value": 1
-          },
-          "bc3ac01d006d7a79abf451f4e18c55bd5006d1faedcab85193235ffeb339d041": {
-            "value": 1
-          },
-          "3e987a9fc3f3d934be3c31742a93e7d68484048cef7d6b06292f72ff5548af3a": {
-            "value": 1
-          }
-        },
-        "skill:0": {
-          "164b1c0e74681a37bbef5966b7cc657caf93ce275a11c1d5001b020de2048a1b": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "5948b9ec20aebb70bfb8ee2a8e221f03a8e7939f7c96797781043f347b470182": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "abe1f06a46019b78a0d9200b63039c54d6c2d1b1670efc6f1edc8b4cf8e838a4": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "64cca2f1d8ac643a792b8cb40b4eb33d01ffb08151f8bbaba0843f6d6e1ce479": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "77f63a321761a169dd84938ac8c86ad4be7af19ede74a52729067fbe27cb90c4": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "3cc5182a009cd8af33e74939f1282f2f5b7c05da9ecea761a58613bb942042a0": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "30028e4649ac045f7c27421cfeff5a5e8bd891bf0d3f06874849373cbfb0bd11": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "cd2bf7b0be36e1635c1201b3190b180c49d0bb6137e6a1edc406b5419592eb69": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "4c3583d90c1a22e4d6c32c50607b318cb83a80c1ae1c6e4c22318a190ffd18c8": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "0c70117085b275ac61eb1725acbb3cb2c17b080f8bac13aa90b65319f0dd1347": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "3384796881414b0c699c8e0da7df3f8d506e857298ad8c36e8296ad0726753c3": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "47588acf878bbbd924de1c9ca8dae550ed9d14fdf972c90f92234d7aa77a18b6": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "ee189da5b6605a41e9c853468671d510a6b48a030749d791acb5887fb9a65d5f": {
-            "value": 30,
-            "name": "Dew Tap"
-          }
-        },
-        "chargeValue": {
-          "7cef05f27e93ba922d65d9891464a629aaa5f03057431d9cc25e5b0427dce046": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "SLC-003|2b578f47a0065b355277a900ec0f24dbbb3801ef6deab105b7cbd0c4d3895a68": {
-      "code": "SLC-003",
-      "revision": "2b578f47a0065b355277a900ec0f24dbbb3801ef6deab105b7cbd0c4d3895a68",
-      "facts": {
-        "chargeValue": {
-          "02301c4642e733be9fafd126879cc537dd4ea29bcec82cbf83e60905fa668d17": {
+          "26c4ad1ac3cf8eadf59fb6eb54f10058b3ce768d9025072c743f3ffbb4fbb1a7": {
             "value": 1
           }
         }
@@ -489,82 +17,312 @@
       "revision": "bfb7078b547af3a85fbd145c02ffe1425864f0b1ac06e944a7b2ae959e831017",
       "facts": {
         "summonCost": {
-          "e3baf2828c93b0d4fc85f1db3fe6ea732878be9d088e36c7c1e78094a0fa8e29": {
+          "a8dd6c3531f8d6f0246bf92b9dd872b4f4443e983e7907e3b4c016c39dd72977": {
+            "value": 1
+          },
+          "065fb4d51ce1d176e48e2d601e24deb09e664fc42c0facaf6fc89f63164d32c2": {
             "value": 1
           }
         },
         "maxHp": {
-          "9374bcb3f086b17d0aa9293823d5746e654d4b6708026a533460939c7051fc8d": {
+          "2a8340334937850c819a1e963f75ecfbadd90add902e7a8529201d88d083d4bb": {
+            "value": 50
+          },
+          "e96c62045d7e45c8ea2dda5f97d2cc4b053566ebb53ca3bfe3e3210c798f8fb3": {
             "value": 50
           }
         }
       }
     },
-    "KGR-063|3c4885a0b836e01d34fcaf30a4bb42bccf0424c959f5cb983e12361b621cfd55": {
-      "code": "KGR-063",
-      "revision": "3c4885a0b836e01d34fcaf30a4bb42bccf0424c959f5cb983e12361b621cfd55",
+    "KGR-102|c0637a3b1c734abaf97207d82cd86152e64f830af1bb133d29414a7acb609d02": {
+      "code": "KGR-102",
+      "revision": "c0637a3b1c734abaf97207d82cd86152e64f830af1bb133d29414a7acb609d02",
       "facts": {
         "chargeValue": {
-          "ee8d380896e56af70f1a1ebd5148b34b9e5c7cfa8033a3ae74ba7fc69eacfae2": {
+          "408bff605e87bef10961c2c3e78c56247a2fb46178a56fa90824b3a6df55bce7": {
             "value": 1
           },
-          "06be63601d35a60bbb48cfdc1eb9e42a1929373af2385351f4f624af8ef46015": {
+          "238662df4ca498a6d48500e9d3418d1441587cb5f08daa46ac47e6eec3d4bc12": {
             "value": 1
           },
-          "61ce876bc5a4e8764be53a418e3b3dba2594d82296c1fb8dd8417dc966372f42": {
+          "4fb71275b365df1724ee77f179d949b3be4ec0e01dbbbb7419cb3fa0faefbfde": {
+            "value": 1
+          },
+          "b4ba11745485ed2bc48e4d631c3f2e8ebab1068fe4b71b0cd2a3e2a5ea36c3a6": {
+            "value": 1
+          },
+          "ac21771ff5df04d55ceb14a3af7cc0623bb52e8caf41d333c2664463894a8676": {
+            "value": 1
+          },
+          "0cee7e6393778fe89ba5a7a87416126cf34122ed5fbbfb46432a44fc55746557": {
+            "value": 1
+          },
+          "253df73c6ebdacb1f9a34b7f43f93dec7cccfc7076cdbb9ef6aa7167c7814386": {
+            "value": 1
+          },
+          "2f67a1abd69ba68ce98910f2ab151b80b8057827f38c117c37d9790b181c3eb9": {
+            "value": 1
+          },
+          "fb6764a96cfe8475150317785abf4ce0174acc0842ddab9f040bf391b32a45c0": {
+            "value": 1
+          },
+          "63247197504a122f63dd2a08debfefae2a5a49fe6fd42c8c7bed74712ec4039d": {
+            "value": 1
+          },
+          "69c029186f20c795189f99292a4830b9e0da04ed695c903051e74de2c010abb0": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "KGR-020|f6c8e04bd34ca00c3582641c11e893be795ab1c9c0c305c144bdabed6c25db95": {
+      "code": "KGR-020",
+      "revision": "f6c8e04bd34ca00c3582641c11e893be795ab1c9c0c305c144bdabed6c25db95",
+      "facts": {
+        "summonCost": {
+          "04552704c118e66059b82da3c121482e23a7c08ff7544fd3106f3e24b60b2778": {
+            "value": 1
+          },
+          "82053c4174ff0ebf1c52dad3aee88926e72499ff62fbfe4354a1ebdd9479ff36": {
+            "value": 1
+          },
+          "3700887797f839d7170898d49bd799db683a01c494689da09ffefc06027cf854": {
+            "value": 1
+          },
+          "3f0e2acd401cf65f9822eb18648a40c93dd9dd91922a3ac325ea801e048f7534": {
+            "value": 1
+          },
+          "6ac17bc561d1a5917040354c6b4041e5320ce80831d1199d027587e526e74204": {
+            "value": 1
+          },
+          "ea23844dd19dba587cd558dd99ce4dab3f597c36184cae4896e9266f5469ba83": {
+            "value": 1
+          },
+          "85a6a1fda606cf5e3613b227b3ce0b9b6ba11415df74bcedb3733c9b38758b18": {
+            "value": 1
+          },
+          "8e487d5faf9a9a7b23d7947d1a5677fb551e4d535c699c1a99686b57dec988ea": {
+            "value": 1
+          },
+          "807af3b67f3cc2462d10e4b24528dba564018d69ae4b528fc9c13d09dc4e5d51": {
+            "value": 1
+          },
+          "6f5e6e512db96749be98c62b64a11a95bbd18182dc74ebef558793a1a1a7f8b6": {
+            "value": 1
+          },
+          "3f19e6692a545df83b8ff9ce3b9dd4bf8ace84b787731200ecff35e34c6b22d7": {
+            "value": 1
+          },
+          "e0ec1a2ffee0413af62d0687e544db567396f14d3169e6c9ce82cb73ac5d0b97": {
+            "value": 1
+          },
+          "81643572063e5d819b44b2e06f533396b7edc97d766bb6c7f6f5363dab0222a1": {
+            "value": 1
+          },
+          "b8d033e79d7a3c399a39edc3e66b1d54612fcb5830c6b3ed445975dda87e1641": {
+            "value": 1
+          },
+          "670c3cd421d5bca8648ea9da87dce177511abada76af8cd7f3f50c8c5e94b38a": {
+            "value": 1
+          }
+        },
+        "skill:0": {
+          "3777dac39529bb1b764c73c2fd0072fa9695c68336ab01bc15fcefad986be85f": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "e8e1f03e8729bd537e99b34f9511b80860f343e9cec5ebd9ec346c5afaaa91d2": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "6edbecb7e68e95c15ad38ea96b55550fd741ac8dcdc04bd776ed0aa8dacbacbe": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "04ef1a9181eb965ebc00fc2f4a3ff196551e0f1e65644eacdf165e8ec67f1a12": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "b86f9157851e02e71341b263662c0e37975812289e604b711793844d49ad2107": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "656f9942b12770d131aaf8c095af8680ed3614d8dd54acbc14d5cb7ed85876b9": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "c4c87c1b6a3f9d67fbdd02d824859857a4b6085c30bc90e39946174d0d92bd4d": {
+            "value": 30,
+            "name": "Dew Tap"
+          }
+        },
+        "chargeValue": {
+          "ba05b918128a3f07f3d7315880de192a8c0faad7e5838b1685d39d1745943260": {
+            "value": 1
+          },
+          "940c1e11d7fc3b515f833017565225954b4d1bc31ea9ee72e2791776eb5df34b": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "SLC-005|7e8a1becead201986fd3aaafb1e25b638e7f0fdd53411db3b2e6980a0fc9e2ab": {
+      "code": "SLC-005",
+      "revision": "7e8a1becead201986fd3aaafb1e25b638e7f0fdd53411db3b2e6980a0fc9e2ab",
+      "facts": {
+        "chargeValue": {
+          "fba9114781fa06fa1b9f376163c087286a08de60633ea7b8f7dab84aa4fb1916": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "AMC-011|7d454f68508d114e52ccd091e1d3cba67e0b75b2d09cedade5035ea074e2c1ed": {
+      "code": "AMC-011",
+      "revision": "7d454f68508d114e52ccd091e1d3cba67e0b75b2d09cedade5035ea074e2c1ed",
+      "facts": {
+        "summonCost": {
+          "ab1c7d03790dacf438e19637e4a6308180beb68fdcc3a62d2a1085ba7fcb11ee": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "ef052cef4a6d9f0a1fa8842931cc3bea755ea3a0e5908f6b833dfec3f639b3ee": {
+            "value": 60
+          }
+        }
+      }
+    },
+    "KGR-066|8b1ec6add15ba2533fa433c4797ffc768320b117d6c37cc5963929d8606a7ef0": {
+      "code": "KGR-066",
+      "revision": "8b1ec6add15ba2533fa433c4797ffc768320b117d6c37cc5963929d8606a7ef0",
+      "facts": {
+        "chargeValue": {
+          "d76a31613f03754364e1c04f0e0c67b88b78d3e89c99c1f62498e8ad9475a048": {
+            "value": 1
+          },
+          "23b571fe607534bad850742a046f18fae2f4c6011bd32d053a12abed1d85e670": {
+            "value": 1
+          },
+          "fd17512a43edf1da6b7f0f761f907923a5bec53a1c453fb7812a7812f36cf705": {
+            "value": 1
+          },
+          "ad41c3618a7175005dad4eb5e94ef09c4644dfe23b2fad0298270ac4e43f9588": {
             "value": 1
           }
         },
         "summonCost": {
-          "88c4cb9dee39d3af5fe736a314cacaf0957f1aeb34273801b4418dcaba309526": {
+          "e5418677b7afa4a60253c16e014351432ba7add7b828bc3b6cddd1d68fb08e09": {
+            "value": 3
+          },
+          "d287ea4b36d513247f65a015e2cd931df52897e9658d9723f62b61d6fa32a40c": {
+            "value": 3
+          },
+          "f11cc478941fccfb0c4e68f8277128d77c62a567fc16bf8b6914514df9f3f45c": {
+            "value": 3
+          }
+        },
+        "skill:0": {
+          "b933be5a25723a921fcf93008fea86e977412d01ca3f496199e38a7d0ccfc6b2": {
+            "value": 90,
+            "name": "Thunder Slash"
+          },
+          "bb876d2e8fcdc935fb6d0b1877db88b1554aa5bd67378996840d17dbe3f52e62": {
+            "value": 90,
+            "name": "Thunder Slash"
+          },
+          "92df56661736c870b95a5c80158f4a2feb53c7684d1f67b22a3a9aa3b1e14838": {
+            "value": 90,
+            "name": "Thunder Slash"
+          },
+          "61c12496260291de4916f4dc3f9892836a948008a75331fe1d7fca1ac90a8940": {
+            "value": 90,
+            "name": "Thunder Slash"
+          }
+        }
+      }
+    },
+    "KGR-009|c891533712d8b5c89afdf5360f48ff95cf147a1bc0462795b248f308f43c70e7": {
+      "code": "KGR-009",
+      "revision": "c891533712d8b5c89afdf5360f48ff95cf147a1bc0462795b248f308f43c70e7",
+      "facts": {
+        "summonCost": {
+          "42b1fa3de3ada8eec0155be48923d728b691df0a1702c78f6b1912ab054cdc8f": {
             "value": 2
           },
-          "26b674c00dcab72de71274d9a0418019cc85be594a39d840739acd0d33b8ba4c": {
+          "76c5b9533eeeba3562ac18342cab85fe4d2b7d8736a43145c4a488840d0c7fd8": {
             "value": 2
           },
-          "cd3de76efaeffbd5fbfc1de2d8bec06ee053ac65e46aa1b8d13a0488593f18d1": {
-            "value": 2
-          },
-          "4d78a7dc8a259b9e06b532d33c956f5375ffcad8708a03861326f5fb99ed5e20": {
-            "value": 2
-          },
-          "ef34bd937d3c934dd035a3c8854ca3f76da56177a3e642bee3c9de855621959e": {
+          "9dc27ad6731b1e34ce80bbe54c73f318e6c1dbc5c7535f2eccef8900e7305d0a": {
             "value": 2
           }
         },
         "skill:0": {
-          "e860d7f84b69fc43319bad01640abb4f2c89078e7c7a1f37d2652b9f4a08d31e": {
+          "8d00dd823809a1d020276422ee1d7ffe7ad9f15f015bebe3017c16f964eac878": {
             "value": 80,
-            "name": "Violet Arc"
+            "name": "Sun Arc"
           },
-          "af7823bba635f460bbda40c2452d0ecfd187d6363e20bd796bb73a5c9143fd91": {
+          "a5c40c1bae15a455d6a00f18e869588ab0a938b5b09e252fc2bc7a6ac7e45b7f": {
             "value": 80,
-            "name": "Violet Arc"
-          },
-          "e4c06a73c6827ec2b4dbc14dc1fde6444edb4714c756c5ea4ce6b21259c841bb": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "1ca05d792a98d3aabeaeddf72dfcb5e4aa4ede705cc21ddb06b0ac1b474ecea3": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "addf30187bfc7cde5d834f686145a0677cd584f41f7878379010c401069bf9cd": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "592a98a7e43a6d2cdb690eb454c9c33f30fd5f6d179303611c6c5471c02925c8": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "c7cb5ecf5edd2acf118bf00ed79a888d5f9655916ea6e0212251757d9415d320": {
-            "value": 80,
-            "name": "Violet Arc"
+            "name": "Sun Arc"
           }
         },
         "maxHp": {
-          "ef748f1ceb46eb13574cd5f6a8b1ce566f8769d14e3a8551c81baae7ee7977dc": {
-            "value": 90
+          "4f478094f6a733ea1fa0cb11b78fbaeaf73ef88d3242fdf1ea6c98c5695e0d5b": {
+            "value": 80
+          },
+          "5c4a08075ec09f09e0c9e0f9e8116d87e0ae159ae0b829e22b7be91df9da30ff": {
+            "value": 80
+          }
+        },
+        "chargeValue": {
+          "c6b486fa2b41930276e7217ce326e2d116920dbd83108ac890803dc121644828": {
+            "value": 1
+          },
+          "cba7b451a142417dca4771891d749f26876eef069ee45c1c960ab46783bdb89d": {
+            "value": 1
+          },
+          "4c5a7d3b22f7431ca0ab0220ced62f0a26a5c7149a22c14c164b751b46ab6aba": {
+            "value": 1
+          },
+          "b4593e1376ea9585eae87f5732f068e9f502b2e034399b560d43017051bdc5e4": {
+            "value": 1
+          },
+          "4b85b104583c77bd2b07ac6af52ddb3739c768f21e8709143ebc2bc3377f6fe6": {
+            "value": 1
+          },
+          "a10782c181148d02c7befa492552a412cac545cba180b7b9eca686b700b072bf": {
+            "value": 1
+          },
+          "da2bfec9ebf6c06caabd843c75f303d5600686062907e73dfb20a52ca8826d39": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "SLC-006|8772c345e1a09c1291b8461d0735c01f80292b68841d9543f8d544adb567d2d8": {
+      "code": "SLC-006",
+      "revision": "8772c345e1a09c1291b8461d0735c01f80292b68841d9543f8d544adb567d2d8",
+      "facts": {
+        "chargeValue": {
+          "61d67fd31de2107c62df514d333d6855ee20964a1909057b7e963e6b87fa0e80": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "SLC-011|f66037258b550dc09e6d3241e4a48bbc91677c6d3f6ab21bd8712c66841d0e07": {
+      "code": "SLC-011",
+      "revision": "f66037258b550dc09e6d3241e4a48bbc91677c6d3f6ab21bd8712c66841d0e07",
+      "facts": {
+        "summonCost": {
+          "25cdcaa3c4b6761129e77965c20a07004348f9e234e99344c65a833d5dbb2695": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "8517d1adfa6dbcfbbb468c79672b82eef05da134bbf1975f5ae6728912ed7dab": {
+            "value": 100
           }
         }
       }
@@ -574,229 +332,300 @@
       "revision": "0dc152df1a0c16d765928077988de20b6b2464259ea29926bd093ba9d9479c13",
       "facts": {
         "summonCost": {
-          "a5726fb540cb286c0981d5f73b3a0ac789e4d5ead818f252fbc6a5722de20674": {
+          "90da22855261a2965bc2d8c1ad277a520835dc1cb1159a17ec18572dd0427274": {
             "value": 2
           },
-          "1650e31c2850799e8add5ca1fc19b18779e761533fdb03985271b6e48a46d552": {
+          "ed0ccc2c991a473e11933df2d4686bd2062963c40509118ece6270b96fd9dc8a": {
             "value": 2
           },
-          "6f754a4626fea330dcad214fa93cf165a2045586b26e93636cf41b654e583dca": {
+          "2e048596002ef35a26bd88a1572d3ba3883fc3f734ed66b0da147614a2fd93a3": {
+            "value": 2
+          },
+          "fa8982e2065abb1d64f00406bb427445a68cb5750a334e5378787e8b98367a28": {
             "value": 2
           }
         },
+        "maxHp": {
+          "f3bcb1e1990a973f5e432c100b89fd1d7859e47d024414f250069a60bf395162": {
+            "value": 100
+          }
+        },
         "skill:0": {
-          "abb9f14b4a39d6b9d84e07d31e76f86d7fae1477c0a8d70164df5bdcd4e1b8db": {
+          "15aeb14e4e7a30cdb0af84f3adc5c740f488737b9b35e68fad89aae3e5de99d8": {
             "value": 50,
             "name": "Moon Ripple"
           }
         },
         "chargeValue": {
-          "4c063f04915dcf60d755c503f65288e14f72487c37f5fef34879362c877d4bd7": {
+          "80ef2b2b9f5e84893669e3f1e7e89fadc2bb477a15a872a9ec6ec6cf9143a838": {
             "value": 1
           },
-          "65ba125c011a7156e8071f6fd6c23aaf6a706bb4e0f00d114f546131b17527a8": {
+          "bc6982e92ee9392b16e06cfb421ba617b905f1033dd6ab82fa2270374e3bead7": {
             "value": 1
           },
-          "a14d8f202417dbdb7e47ee23a6261a538dac45ef3b394278979044a3e9c37f00": {
+          "87420ff37010ecfd4b663cf9af347d3eb54da126d030fd2866530fa4ce4c6901": {
+            "value": 1
+          },
+          "4449b38cadde796c1ce61cc54cf5b5111252448f771c0126926d6c12c5704ef4": {
+            "value": 1
+          },
+          "92c2682f6958bc108a5ca2519593a3bf73ea013779f50072e159ffd6fabb44c0": {
+            "value": 1
+          },
+          "8086897e2113a4b5d29f1bba02348362c2e774580bbf821c6562b5a57f544089": {
+            "value": 1
+          },
+          "4e34464c8d8c7a508c3cd46aecb890e640bd5d2ce4eabeb7e62e587b83af6db7": {
             "value": 1
           }
         }
       }
     },
-    "AMC-006|f07b6f4a2edd7dd97dbc55345aec466e98bb0dc7a8d8f071714f6fb9f1bdd134": {
-      "code": "AMC-006",
-      "revision": "f07b6f4a2edd7dd97dbc55345aec466e98bb0dc7a8d8f071714f6fb9f1bdd134",
+    "AMC-007|d11ef112043a492f8f118367a74245c3d1c2a1511c82006990e6e4ffee64a154": {
+      "code": "AMC-007",
+      "revision": "d11ef112043a492f8f118367a74245c3d1c2a1511c82006990e6e4ffee64a154",
       "facts": {
         "chargeValue": {
-          "771565366c9883dcadb8a5a11654e806d54304f8c4e0925c399044e5b46b4987": {
-            "value": 1
+          "4b4f337f860f7a7be3a08a837eea757975db68f5af74f85262b935927d897661": {
+            "value": 2
           }
         }
       }
     },
-    "SLC-001|88cc5b7efde9b0a06593e8ca5fd134ca15ba19ae85845e0754dd4ca1541eab30": {
-      "code": "SLC-001",
-      "revision": "88cc5b7efde9b0a06593e8ca5fd134ca15ba19ae85845e0754dd4ca1541eab30",
+    "SLC-009|94456eb2ef53d4ea5a978677c6d8c0f092dc6590ea1f236ef650b1e7209111e5": {
+      "code": "SLC-009",
+      "revision": "94456eb2ef53d4ea5a978677c6d8c0f092dc6590ea1f236ef650b1e7209111e5",
       "facts": {
         "summonCost": {
-          "e4eeea5af35175c4c6c4867398069c640a33594dfa10a7b7364eecc07fe2212f": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "f8e7dabe14044f9196ed84b2af1b30fbd465efca74a52b6f4e9c96c86b6c64ba": {
-            "value": 90
-          }
-        }
-      }
-    },
-    "KGR-062|2963e5585f553a586d7e32427fb14fbd8d9882238c85090ac7d7c4e1255c4143": {
-      "code": "KGR-062",
-      "revision": "2963e5585f553a586d7e32427fb14fbd8d9882238c85090ac7d7c4e1255c4143",
-      "facts": {
-        "summonCost": {
-          "a93cebc594184521dd18e80096c6e4596db4954feec3f4bb65c24661608badfe": {
-            "value": 2
-          },
-          "c85753355bd91ed9b5f664f75b629274b3d16b0ec9ac4e3f8253bdda0fadf639": {
-            "value": 2
-          },
-          "5e181d1e0cca856616f9f0094483d1930e17600bdde89127f8d6c0da111bb1e5": {
-            "value": 2
-          },
-          "eeee08ffe0d2661953347033fa84a1e2e0ac8e3d5061b6262d147287df38066a": {
-            "value": 2
-          },
-          "7f7fab50c23c4f1d780d373d8cd4e83d585b61f8977a8c9bb09431a7ec70a08c": {
-            "value": 2
-          },
-          "89d8295e6c396ea1256247ba9a4f67221ff4c8908b59560f363734fe8cdb9fb9": {
-            "value": 2
-          },
-          "a56bda51d4517ed19bbde4d75da7f3fb9958beb3836ceb5590b8d1bf86b22e11": {
-            "value": 2
-          },
-          "abf7e3b5a09c0d8d39709822b8c88fcf5e32290f1c53354ebf3d325f429ed645": {
-            "value": 2
+          "f2b4258c16c285dee76e3db6d3a8ce8d7d5fb93e303885aa0cf7d4a0d1ffd273": {
+            "value": 5
           }
         },
         "skill:0": {
-          "e87a4850918748906540939f36432f1f0c716f35afcc4f02487b57d43a98395d": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "c870a6b3ba39ef9ddcf4e0ea3e36146704b476f14e33d1f8fb3b59c83dcc3008": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "fa7ab141d316768f259de9ff9fc93725a8302891d4b5f889c880b84211cae8c2": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "7e463dfdea518e424f5d53a94462c93de8cd007b6dba90ccf2b8d53d3bbc4a9d": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "b6aa8d31a5abaca2b00b9cb49c3c2a45a905d6756a4ba02a4b19d250d74b64ec": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "6bb9beaf94accf093189a752b8e9832cf67829608ff86fabd5b04863eb3c354c": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "9d49618cb47139ee7deadae73c64c8655e6197129bb6ac75ba72149315f71426": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "c6734563f27774ba6013ae5818588edf7cff0e8b423be09bf44bad06f2faab95": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "e95b39d778855b3963abd07e019273a3da8d673fc48a1a38db3e8ef9f962608c": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "996ef0e80f7f21e52a459395406af98e480746bce47f0d9ad403ea701b7d2f31": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "a36724db17223155eeb33e45a526c878dc084e693d14af1f1bd798adf9d2073d": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "b172bd4cc48a9856e0290d5644533d20280ca8434b1c67104e11d9cdcff5d783": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "f0496aa0a306b757a859a0847e9530dce4f976c72fcc818f46a4a409a31230e9": {
-            "value": 80,
-            "name": "Violet Arc"
-          }
-        },
-        "maxHp": {
-          "99b7430f5446f7f2da13689f33f6f782d67c7a8ef61b9126f5ba9455c1b96af1": {
-            "value": 90
-          }
-        }
-      }
-    },
-    "KGR-102|c0637a3b1c734abaf97207d82cd86152e64f830af1bb133d29414a7acb609d02": {
-      "code": "KGR-102",
-      "revision": "c0637a3b1c734abaf97207d82cd86152e64f830af1bb133d29414a7acb609d02",
-      "facts": {
-        "summonCost": {
-          "9a70e7d9ecce3ba3bf792f092023a37ccf872386521df3a3e1c5f95082f03630": {
-            "value": 1
-          },
-          "cd4de68268f4b6d14a0efe3f58d99681e1c1e6387fcffcabac38057c777b5b5a": {
-            "value": 1
-          },
-          "5d448dd2d77e05fb93400cf6b5d00df6c9065e2ae3c4bea28d5966eb4dfdc461": {
-            "value": 1
-          }
-        },
-        "chargeValue": {
-          "1c557ff0c41c75e99efafdebcc36744cf1ed9391417d13ecb45d9ff59dd6c121": {
-            "value": 1
-          },
-          "052e3addbb34ffc54a0ea0e83e6317a7638b27dba0286ee342d7958112f1fa3c": {
-            "value": 1
-          },
-          "ccad6b9048686ce594042d3e62ffc0e7699e6e73ce9a90dfd5410543884f1067": {
-            "value": 1
-          },
-          "9e97a37cf706d745a4f8b4e2f21427fe71e598d990ce6bc9ba85bdbc3aa9d788": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "KGR-083|84ae838ac56ed47b7fdc2d43ba62866cb5e628d63ff4610c7ba53fe51acb6a1e": {
-      "code": "KGR-083",
-      "revision": "84ae838ac56ed47b7fdc2d43ba62866cb5e628d63ff4610c7ba53fe51acb6a1e",
-      "facts": {
-        "chargeValue": {
-          "e80122cc9ca35a97d9e2c074244d201aafdb315135eff10714f1fb9fb3a3fb33": {
-            "value": 1
-          },
-          "84bc5ccddc457aab2db3d7b715fedc392ee957e11e2963aaad92f2bec9547ad1": {
-            "value": 1
-          },
-          "75c253f0bee99640041bb1343db08931aaa51bcdbad78b378c6d7c5b89d0fbfd": {
-            "value": 1
-          },
-          "7321206041e52658dddd82868d6ce496eaa5b613866e8a6f1129d099dbf3372e": {
-            "value": 1
-          },
-          "760e629c946a16a23b9877000e423cb1d521bade296f9a1f7432c65acbd0d5ca": {
-            "value": 1
-          },
-          "898ac5946b04d587ea2d3a58a9dbe1502ff1e705745ac7282b7793dcc6ff8261": {
-            "value": 1
-          },
-          "4019d36011fc53174ccbf4649a2476134cc0eb8dc7a5ddfa844aae8d9466ee04": {
-            "value": 1
-          },
-          "dd8da275f35b5e22c529240c9667a889d915841058d6194bc2e7e3cd4b65a8fc": {
-            "value": 1
-          },
-          "35fb2170132de92ffce47a1a32c8f79b5f715500bed3f6480e4e01f792650f59": {
-            "value": 1
-          }
-        },
-        "summonCost": {
-          "4ad1141c46c6fb6d748c325ae1b9019e94cdb0a2b2b4dc470b8444beafc53a51": {
-            "value": 3
-          },
-          "6b8469c49e454fff95e7d582d381446d0406b2b1bb6548217ff50c5da1dcdf45": {
-            "value": 3
-          }
-        },
-        "skill:0": {
-          "7e7ed22ec70637695bc950c49bdebdfa4aa1e5d335cbf6f8bbe2d0ed83c89f3f": {
+          "02adadd3fdbb093d82312dcda013e0c9bf807eb9911b3c4fcbe1a586ea050282": {
             "value": 70,
-            "name": "Drifting Flame"
+            "name": "Quagmire"
+          }
+        }
+      }
+    },
+    "KGR-024|1e125415c2d21248a9cb03b620f195a7fc3be2e308fcb2ac43d54b7642fb8b34": {
+      "code": "KGR-024",
+      "revision": "1e125415c2d21248a9cb03b620f195a7fc3be2e308fcb2ac43d54b7642fb8b34",
+      "facts": {
+        "summonCost": {
+          "23fb8c2f90efb14a35ce1c1c0a8c1624fca924ca2c9fb0f7214b09b88eb9c079": {
+            "value": 1
+          },
+          "5286b9acd2e2b4d1a27fd6d2f3f241c8dbd16b4fe31e982d609585b39a4f01c7": {
+            "value": 1
+          },
+          "44ae64c747642036c5c7d6eda4b3febab8cc704d0777faa21e56fe912339e7db": {
+            "value": 1
+          },
+          "5a5ccaf0ae2348a3d5e109b9c8a381de67d6605e614c61a0e9488cb429a831e9": {
+            "value": 1
+          },
+          "7159d7a3776d1162006a9d95f480a4e0334c189aa61696e17f5c803dcf0db399": {
+            "value": 1
+          },
+          "227c5b2db19198efca4e86b4fd18203af3c131c241599ad680cbd8675ce6dec4": {
+            "value": 1
+          },
+          "21714ed723ced6594b7433c4a8b6c68b94b53016c0ad8c99e9a25168cbb8060e": {
+            "value": 1
+          },
+          "b72748822aecf5ba000440a25d31dae2933d63423d752781d2b3f8966e664e47": {
+            "value": 1
+          }
+        },
+        "skill:0": {
+          "f3fa37cf94b866a0bf845b9e0e402cec32ace204ec3c2c87c991b9558b094aa5": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "9af4edd8cc0307dd1181ea785836019f8d012cef920523bdb802d5fda7c1701d": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "b5ac1b7009985e3d1070d4eadf34ea78d5d293b43adc6053ad2b18f07ffd69dd": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "67b7ccfd9f90986213c809573c66cd5cb05bcc5b49a44819a5e75e786e097c91": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "14b5e9ca2ff3473fc164258300cd5d93e7bb056a867b55fa4dd1e817a4a71dfa": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "fd14035f7c33bc891feeba5f23a3ebaf2c5b654b80d2bf587b670fccbd310815": {
+            "value": 30,
+            "name": "Dew Tap"
+          },
+          "6cad398733c629de7f9e3f8475752141e771d1bdb5042ca496149f985c910615": {
+            "value": 30,
+            "name": "Dew Tap"
+          }
+        },
+        "maxHp": {
+          "7b5b4e2017f65ced199b62fcc35b448eb6967661b8a06a9bc98e80c2974cbb96": {
+            "value": 90
+          },
+          "ccdce3711b839281306ad2053cca814ef0caf5c6cab602f73a86c2693b4b5209": {
+            "value": 90
+          }
+        },
+        "chargeValue": {
+          "3889b8ebcb4ca8586b3a2632ebba76707535e5bcb38f31bd6bfc83030f972df3": {
+            "value": 1
+          },
+          "dd2ea707500ec9e5a72af788a739edfe6727410e517ffd272fea9c7bccf322d4": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "AMC-002|85992ee25bc2836a0cbb2643439f39e7830165229bfe1aaeda6f75603500e7b1": {
+      "code": "AMC-002",
+      "revision": "85992ee25bc2836a0cbb2643439f39e7830165229bfe1aaeda6f75603500e7b1",
+      "facts": {
+        "chargeValue": {
+          "d2a5582a7126d6ac77c1784bf6071520dc2a68ff30e6d8de621a03b7b200a6e9": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "AMC-005|65eeaef4c204097c07695c4cd92c1213602c466fbaf6a9c81815dd1912506140": {
+      "code": "AMC-005",
+      "revision": "65eeaef4c204097c07695c4cd92c1213602c466fbaf6a9c81815dd1912506140",
+      "facts": {
+        "chargeValue": {
+          "0335ec0cda6099cd7faf239b6747ecf032d96f17f953f575c639757e21359588": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "SLC-008|2a0779c460bd84870ab62fdd36edef3d2a5a8ebf677f5b55b01396d42bbeeeb3": {
+      "code": "SLC-008",
+      "revision": "2a0779c460bd84870ab62fdd36edef3d2a5a8ebf677f5b55b01396d42bbeeeb3",
+      "facts": {
+        "summonCost": {
+          "a48152337e158c8c814e359afdb2dec47563241508bfabd922cb4bb362a3483b": {
+            "value": 4
+          }
+        }
+      }
+    },
+    "AMC-004|f7062ed60686e442cf2800e1dff9254ad05914e4d586e74fda1b398fc4dae7cd": {
+      "code": "AMC-004",
+      "revision": "f7062ed60686e442cf2800e1dff9254ad05914e4d586e74fda1b398fc4dae7cd",
+      "facts": {
+        "chargeValue": {
+          "af736ac0c702b27f76d97dfc9e2897d962029ee6771369345a2094e25e109759": {
+            "value": 1
+          },
+          "f684a4e68358f035572e4d7d450e2cd1ad9ea1bb2fbfd189d966ae89621f7a9c": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "AMC-008|b3fcd92be905e69ee66f05fb72e9e210deec0dd41daee140a396b114814a9976": {
+      "code": "AMC-008",
+      "revision": "b3fcd92be905e69ee66f05fb72e9e210deec0dd41daee140a396b114814a9976",
+      "facts": {
+        "chargeValue": {
+          "237e726353bb67fc7bdae27131529ecf99324c688f95023aeca6d90a40d9921b": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "SLC-007|6745d7314c0e24d139726ae5cba6b6eb18e7c341a22712a58d5e38526061e806": {
+      "code": "SLC-007",
+      "revision": "6745d7314c0e24d139726ae5cba6b6eb18e7c341a22712a58d5e38526061e806",
+      "facts": {
+        "chargeValue": {
+          "64d159c8e4e83857607ed6e8abaf3c080f7f61860c9d2418c260fed24e4336bf": {
+            "value": 2
+          },
+          "ebf29f3e48b7cf45ec23763fd530570cb8f20c165c5a884a9b4c748c949c9247": {
+            "value": 2
+          }
+        }
+      }
+    },
+    "SLC-002|8f61ebe8caa79e9a874a7a43e11f4e9141ca544ceadaca46affe906fd7bf7209": {
+      "code": "SLC-002",
+      "revision": "8f61ebe8caa79e9a874a7a43e11f4e9141ca544ceadaca46affe906fd7bf7209",
+      "facts": {
+        "chargeValue": {
+          "308451eb0da3ed3e550e0acfabccdc6d2aabd15cc0d27ebaed6e7c9f902e9588": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "8a82a9cf17e40e66b387317a9dd471f739a23a32982653c544fb03d6b12a6d02": {
+            "value": 2
+          }
+        }
+      }
+    },
+    "KGR-064|5af29b87146216bc4ce5d635fefb6ca682a293289056a4da1ea441eafdd7f14b": {
+      "code": "KGR-064",
+      "revision": "5af29b87146216bc4ce5d635fefb6ca682a293289056a4da1ea441eafdd7f14b",
+      "facts": {
+        "chargeValue": {
+          "23d8358a040d83edca7017e5ee6cff546cd50ab19f352ef864d99ac0ddc7c439": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "fd726a3a16fad74f27bee71ceef2466d73082b1e4a4a38d2c9bf8f9f81e75f6d": {
+            "value": 2
+          },
+          "8751e8eedb8a71eecb0194835f5cf8693a5f9b0c8e330213147bccc61d38b8b6": {
+            "value": 2
+          },
+          "950c75d02d56aca03d4dcf53f4cbced03696cef4fa3c25d142f8996a277ffdf1": {
+            "value": 2
+          },
+          "9d4f77ea6f4444cca98e82428779750c7982748b483c38cbd41f951abc64ce2d": {
+            "value": 2
+          },
+          "8511520d7b2b8d98f1136f86e54dc07abc76b2b7d3834c63c77aa762b524614c": {
+            "value": 2
+          }
+        },
+        "skill:0": {
+          "fe2f24359419d7390e50303365f6bc67d79e12b57aad614065f501d751872558": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "8d2c62ae88eb2d080b6c3915bf0147518b6ea22bcba0506107ffe97c7b618e12": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "57782ffd5e9add4abd204275cb65d519b523556ba9c8c688faa97fc3a9fc6eca": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "5394db92ed1f2bb596c31d73285eacef05eb62f91c0bef59d0393b6eaa23856f": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "5e440a2dd4ffeb8ec1a5c99a75bab5bedefcd6ad8d26923ab94e5142ddadf899": {
+            "value": 80,
+            "name": "Violet Arc"
+          }
+        },
+        "maxHp": {
+          "724dd30f25020543f55e5035034b05df258df67414e62f49f6cc5fc7296bf5ae": {
+            "value": 90
           }
         }
       }
@@ -806,227 +635,853 @@
       "revision": "b30e77a44c9a13b579d4938422d8eaa3bc08358a5d19f36eb96c79b31dab07df",
       "facts": {
         "summonCost": {
-          "ce08d1a212f2e07eab239495fbc8f6d019521b983fe14e261f0c1b9e4597d276": {
+          "6b84cd491fe2ae4e8f22ff6e8a3d8e37c195a1d7bda01aa9bf8b12236b71ec1b": {
             "value": 1
           },
-          "9dbb292b86a1d95632befda4ae5c7790fcb219f40ea3465331874ae5b067b55d": {
+          "f9dd19ff7b85fcdfb9af267ae381ce3bee62d29420a9d0b39a52289f657fffee": {
             "value": 1
           },
-          "ee77bc3ecb0469656332e1a50b4312526326b00db6b20cfa1551b366d85352c3": {
+          "210c2d90180396bd467785f48ffcecfa3dda188b6881ec94b388cad843c21c76": {
             "value": 1
           },
-          "d265336d3d4bad4fa665e4d0c07dbf6d455788f613fdc20a44f9d62b6e1ac130": {
+          "31edc49bc0433f53645177b47f10164e5c6a92619af89464b1c6b268176b9293": {
             "value": 1
           },
-          "ebcf50ccd4f2c5cedbd0deac0d143baf68e009b47244e8da063a249fd4b03dfa": {
+          "7050d82ac6ee60adce8693125c4a94e59025d3eb640320183fd6815daf6ce1a5": {
             "value": 1
           },
-          "5373126d24bf28a5fbddc7d867ab2f9e59f9a3aab3370b6a058903e206fc4ec0": {
+          "2b95a51c2498be721ebb642e066e147541e38ec013016b9fe0909c3d46fdca2a": {
             "value": 1
           },
-          "4f678b0ebd262deef425db73a7ad028c8248be24e9d400b99cac196fe4b26594": {
+          "0a4431b33830d2e106d8b130ef589aadb226ca87c9905cf8dc9c20384972e381": {
+            "value": 1
+          },
+          "7365dd59f84412a79c64c8431085f524ac4cfd12737d53d2c9540fc072084306": {
+            "value": 1
+          },
+          "e6f8da9b35039b91b3a8ec8068a80cb020df467967845f20661e2100b7d100c9": {
+            "value": 1
+          },
+          "31d0f3e54ed828b75b8d0c40306fbabf86a8c4fcc2d6dd5ac260695343706d66": {
+            "value": 1
+          },
+          "112ac8656ef6c5fb40bac912eff8097404dcd1c6d880266b05dfb34332f510fc": {
+            "value": 1
+          },
+          "fd3f0d7828dac162e2ef3f7ce221382361c646fa029ac04b7b0f13c25eb9357c": {
             "value": 1
           }
         },
         "skill:0": {
-          "395f45ed69067f7503edd898964e5f3849652906e5b46e0fded80fb7dc6e9efd": {
+          "ca64a765280ed824fa2742fb277feb93776c4ea8d813fd8bbad8d3003abf7a33": {
             "value": 60,
             "name": "Ember Step"
           },
-          "fe3e9582604a0c6cc265a88582c64686946ea0a34bf1dc82b5c58b95ef153f22": {
+          "68022d1f6b79fb60cd484c86a522c2858889170d8ec3562a420c870af15c56bb": {
             "value": 60,
             "name": "Ember Step"
           },
-          "c53c87e7940538afd6d0dc729809c9f85e0038a87e3af1a943bb3d0ee7bd5c9a": {
+          "26ee83f536e255f1f3fdf22a36b29bbaf13475b5ae2991813e9e819643523932": {
             "value": 60,
             "name": "Ember Step"
           },
-          "babc7148c5f88c69f227ead8c5723de4a6554c4cb39acaaf317ccfd0bf3b3a1b": {
+          "98f24201f54795de10e85a3e9756b14c3a458f1ca9fca6bfdfde71fddaa7a2da": {
             "value": 60,
             "name": "Ember Step"
           },
-          "ee558737eeaf8855eac5c011d761f6343bd594f65e75f1b9f41cfadafa091841": {
+          "2edeb3d98870b057d842e6980c1b856e2dcd2a70a32aba8f92d7b448a72fb8db": {
             "value": 60,
             "name": "Ember Step"
           },
-          "709a59970b25f59ab2be36ef7cd9fedea824982b9b5972d17635bcb8d9496eec": {
+          "9832887b9aa30199141ccc542d341ab9f2482c8b79f949b3dc9c8b5e017c1a1f": {
             "value": 60,
             "name": "Ember Step"
           },
-          "3ad1e2cd4505c9f3098e739e9fa5835326594ebb40b0d98313e6ef2615fd2db6": {
+          "6494ba1b1cf8fc7c4887e7d7bcc535abce021d51bb4d612cb248ec1cb9e3f771": {
+            "value": 60,
+            "name": "Ember Step"
+          },
+          "ed4cfe2f14bd543edc61154423d1bb47cf8de564fd500e62e1eced35bf7a8721": {
             "value": 60,
             "name": "Ember Step"
           }
         },
         "maxHp": {
-          "4ac00ff900315c7ec04fb4f5f7d269bea29ca16c134aab9eb7186a3b4979aba6": {
+          "47e24d6bd33297ace71da1bb574bfc44c4f603b55bebf7b20c42886c6ba82088": {
             "value": 70
           },
-          "f4f06c509bed1775adcf22cfbd9ee712ec0eca58c789d290c3049450ba072101": {
+          "68fccaa1d1b5650e923130e37ecf217b828ffc5abb2fe528c8bebe6190b7299a": {
+            "value": 70
+          },
+          "7f51f3152412a36e5a9e060a118140230c7f08f5f6c6600c6d89335eff792ed5": {
             "value": 70
           }
         },
         "chargeValue": {
-          "a192d35e16efacac10dd96dfc576dc97d0fb3ae12f2c961240bc7a572dfc1861": {
-            "value": 1
-          },
-          "ba98b2a2b41e0e6e23c35949363bf0d33dd306e2f70225b7e253d24beff663eb": {
-            "value": 1
-          },
-          "737f7bbc17fa9841f15a5ce7c0c1edefcb0d95a9223b0588a3770d8301a85499": {
+          "2c31403ad552d958eda2d8b0e3365a671b91b9c965f3f46a3cb7abb3d4fe6b68": {
             "value": 1
           }
         }
       }
     },
-    "BS-039|35dccc022bcefc290acda8caff9e64f105510225c6d3d386c026d1b918f82159": {
-      "code": "BS-039",
-      "revision": "35dccc022bcefc290acda8caff9e64f105510225c6d3d386c026d1b918f82159",
+    "KGR-056|ec14690e8a0b7e530851aad13d121148b2fbcd80facebf107ab1bcb21b5bc0b3": {
+      "code": "KGR-056",
+      "revision": "ec14690e8a0b7e530851aad13d121148b2fbcd80facebf107ab1bcb21b5bc0b3",
+      "facts": {
+        "summonCost": {
+          "0503f14c097c70f754ac6b489de5fb715f0bdcf5f5d5c87cf2ce55cf7f6198de": {
+            "value": 1
+          },
+          "67293f81bf8879926a7b08560e01705815d55d83f1a25b5146a49aa6eda5062b": {
+            "value": 1
+          },
+          "c3a5a3047fb55b0e97d756448cdd7965b30ae6185198f77b20db8d8df2a52cd7": {
+            "value": 1
+          },
+          "a1e24c018b0ced3ae32e0d0d8e011ee28dd4a15cbd5499ed02aeca14bc8c36cc": {
+            "value": 1
+          },
+          "c85d74f72a62ca386f8e5f4bc1715feb4e66253cc52739c0295b413d8c349b27": {
+            "value": 1
+          },
+          "09df8229e4ed0b77b25521d3c5533513fb2b5fbe86e07c2589dd22ec63561a03": {
+            "value": 1
+          },
+          "c1d6eeeb3285a20d18e85dfff1c272dbabaa3177e398eaa325ac67eda11953a1": {
+            "value": 1
+          },
+          "40cbfbbbe3411fdef1fc5e4c87b7c343961573121fa2c0dfa357822488a910d7": {
+            "value": 1
+          },
+          "5e772c4007becd40be74aad546825d05f84f9ebcf4ffe698602078e0c7273c55": {
+            "value": 1
+          }
+        },
+        "skill:0": {
+          "732343bc6081ff9584f2055fde54f2975d59d25cdcc952cac2b7091fa4605b8b": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "8f30820e882df46835a1619e8cc32869b58cac9fb537d64a3664309d55e41861": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "344513876934e9be34be90f2498d8d4a770129d119a6d821955a1b8d829daa6b": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "f1c299a22756cfdda63a3640c106ddc7e19c4883763a6005fbd2f8a2147695b9": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "65a9f0609a0637d388cbb2b702d1a6a3867c813cd73c2561d445196cfb01251d": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "d2653ee16965a3d3a6a7fce6e41512e0c466f8c37d68e57730953e40b923fa48": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "332f9bc6032412107ed20262bcaeb1f36cd9996396c744f660b0cb0bf45bf1ee": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "28e9af17ccc825fc59969da50aa382ea7ff6b9bc28614d142ee947b1062b917b": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "8898862f8889dc6af594f0ace36497e394c9c0c555fb51db803020f70345db93": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "28f6dfbda8f74499aac86bb188d25a46c0605aa50fb5b9abb3f1225fc80b0ddf": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "ad6a426a4aceea879b901c29f4d943c0aceef2ff26218d635a0eedc79f1132f1": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "720f17ab04ab6278002e3c86fc8d4218da404dfb2b360312f7ee1e9e24f93c1e": {
+            "value": 70,
+            "name": "First Cut"
+          }
+        },
+        "maxHp": {
+          "367ebcdea6def52d5a00f4837ed7f4f3006161d434904dcdbf1ecf9268ee43e4": {
+            "value": 70
+          },
+          "3429cd25fd766a325939ff5831c0d9c15e56c4f4a5d729f880f86bff4344d20b": {
+            "value": 70
+          },
+          "7ad54128590d205cb5408a4ea0819ef09013486244f14f6536c0d0677854c31d": {
+            "value": 70
+          },
+          "8b45746b18fd3428e1935f125b0fcffe1d103e2542d8a1a9bc5c94f22f0a058c": {
+            "value": 70
+          }
+        }
+      }
+    },
+    "SLC-001|88cc5b7efde9b0a06593e8ca5fd134ca15ba19ae85845e0754dd4ca1541eab30": {
+      "code": "SLC-001",
+      "revision": "88cc5b7efde9b0a06593e8ca5fd134ca15ba19ae85845e0754dd4ca1541eab30",
+      "facts": {
+        "summonCost": {
+          "b45e2c3687fbba7c5d2c95aa6d3380d582b59a5c1f1dbd952dfb5265d296b3f2": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "8a18d9f96a1f24d7a844251799b27d8e158956c6826aeb21de3c04ef86e28145": {
+            "value": 90
+          }
+        }
+      }
+    },
+    "KGR-054|4da7affc0e36083d926d1c34d1509c5adb1e1962a63ef79a10cc5c580faf6f28": {
+      "code": "KGR-054",
+      "revision": "4da7affc0e36083d926d1c34d1509c5adb1e1962a63ef79a10cc5c580faf6f28",
+      "facts": {
+        "summonCost": {
+          "705db7c5ccaa5967a2e0c15d3522fb88d4dc1307bdfc0bd85824592f0c4be683": {
+            "value": 1
+          },
+          "52286c5824b95f7ac0963a516e16c8b15856a497f3f287e2f074cfc8e75e3f55": {
+            "value": 1
+          },
+          "07246b3f91d247be2d29d76c80a9a30a989709b0e3be2a8d72d36880e52b93a7": {
+            "value": 1
+          },
+          "97424387b6f35f5b0190a975b07efa1ea4079ce6a2fdf613c46792730db60bab": {
+            "value": 1
+          },
+          "bcdd8a5c7c315b50faeb3487b2ce314a193acf90c3d49172cac9d4359de858e4": {
+            "value": 1
+          },
+          "cabe20ab0a3b22ee20be340b086b9e4ee40ed42c5e152bda4bf7c1bce4ba080e": {
+            "value": 1
+          },
+          "3d36451e6e1f2ea62c4bf66cb7d8af3a4231ffdbbb655785c43e186809691ca2": {
+            "value": 1
+          },
+          "a0a5ad338ff768c558acb8525d3811191b2d1fcaac2fd9bc8f69933e66ec283e": {
+            "value": 1
+          },
+          "edfde66c4c677758184164e5c79c9f3b8bfb3b14b4263b0b36863857303b93f6": {
+            "value": 1
+          }
+        },
+        "skill:0": {
+          "0cbfdd200135e2ce0563db29ae9b742f8fe0dee826a69bda17da289ae7b2f6d3": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "20053358ab049e71f1d4b47cbcd5eb88ff2c162fb03a4c49408822fd6940dd1e": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "ee88d0faf4824dfa387f50974b41a8211edcf6a8cf976d5cade36e2055b030cc": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "e607a28b985b68e93b7fba83bfe8c0a448c43d644d8e99ddc2069f80cb59ee73": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "696708d1ef4f461cd3da57a696b5b23a8671cc568811a4de695079aa7769608d": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "1693feafbdd978373e2bb1a363db789e358cd80a565fc63c9974a058d5b4e39f": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "573e661ca4fa110fca360134bc98ab36bd9f6d8918a00091c11c16ab8014a4f7": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "bb4a461e9c808f6dd49d7ae73d4b9b868a5e3ff81f3923b99dee0f59cec9d013": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "b66a972ac6a8dc108eb008c8cae833db0e22e42a05f522bc8f00429f7cf55423": {
+            "value": 70,
+            "name": "First Cut"
+          },
+          "37d43ef3d193ddf248b2412a8a865a8221397370ef8084e92439206c0d33dd76": {
+            "value": 70,
+            "name": "First Cut"
+          }
+        },
+        "maxHp": {
+          "46dddbd3e6609efc24cd0b472c6e3e86ef8e39b8b2c1dd48c5c9d27add410a60": {
+            "value": 70
+          },
+          "050c1d20ef4a6e88394fb497e2d215d4341bbcb6e5eb81f5d1d10569ea808787": {
+            "value": 70
+          },
+          "dfa07f0d9f98a9dc4c0da750d2d129dec76629de53040fd1c6749ab53f79e786": {
+            "value": 70
+          },
+          "f30c2b0eaafc51cbfa343491c37ce212ba12251f9f622e8b4eab90be542cab9c": {
+            "value": 70
+          },
+          "0ee2e2839342783105fa36704c5cba7b194ee1a3de2490db1e41ec052e4a6e8c": {
+            "value": 70
+          }
+        }
+      }
+    },
+    "OSH-072|cf470ee25002234d44d08f21070aac5e2ff39f41e3e1a7e0d70e2dbfdaace577": {
+      "code": "OSH-072",
+      "revision": "cf470ee25002234d44d08f21070aac5e2ff39f41e3e1a7e0d70e2dbfdaace577",
       "facts": {
         "chargeValue": {
-          "d924a04b4f6051688d3cd1df8a2bac29c040e05c22daae35e1d21898f69926f7": {
+          "1c074c1e68268092584a1047f636801867e2321be442f9aa4bd4df59b5ed84e9": {
             "value": 1
           },
-          "ff86cac95a410095272d3015bd86adc335b85fbfa3c800368aebb1d7d3205b04": {
+          "a4c804f53f42d3e748686cf9c89d6663a27d45ddc0f3b730aa87af8e938c43d7": {
             "value": 1
           },
-          "a3f9f9297c9c12feb7d6e11cc6b4bb83b82e39758e8bcdb8d41f58d85ded9b5d": {
+          "51a12935432be4dced5edd3ad21d800142ce51d7172c72654dd199f960e2817f": {
             "value": 1
           },
-          "7371bdfea3f3c1071d7eb700c24d96802e25706a8ef183919bf41a419e7b9bb6": {
+          "5f1ada36a648c32cb7028099deb9e71a3fd71b1a34f9577ac3165830b61eca6a": {
             "value": 1
           },
-          "0d83baa0247a46615bbaf82be12a2e6b1cf5cb537e5a9e13e3cf85f84a7af0c5": {
+          "015a7c3be0bca09d943f9bdaa1fcb5fd8bb662c4c42b2b257b79beeb9f3a7e02": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-005|90ea16d3ecb4fda3f5716d8c654d949521aa2cb7439c770ef42664c938cc0d10": {
+      "code": "OSH-005",
+      "revision": "90ea16d3ecb4fda3f5716d8c654d949521aa2cb7439c770ef42664c938cc0d10",
+      "facts": {
+        "summonCost": {
+          "6acef0f73a6e137790accc3d895acbf5738cac00637534aa802364b6fa2f7178": {
             "value": 1
           },
-          "c45300345852faa2e7975b8d64abdcc89d5cab2241fe655d4865ac009410627f": {
+          "9771f33ad8495e5fea0afeff2f9c7b5db39ca3d670bbbaea5eab5e9ff30ef2e1": {
             "value": 1
+          }
+        },
+        "maxHp": {
+          "dba040957d5912eba961778d28234c56840bf84e2728314d270ab6782c385231": {
+            "value": 90
+          }
+        },
+        "skill:0": {
+          "d881551b9fa4685d733b0479df50f8ce7791e018f903fb074989a26dd19282b8": {
+            "value": 30,
+            "name": "Jelly Bounce"
           },
-          "21761d8439f3b5fa87e41468b799de030cb9d92cb17fcc89901d7fa1236ff7e6": {
-            "value": 1
-          },
-          "8424cddebe72a45a6076d94a8f4ef2545dbcf61bd0f921f457ee5f0d0c68e29b": {
-            "value": 1
-          },
-          "1ebd9cf24090ee8b06786927112a493c8135ce9d225b33177fc0ca45dfe1a4df": {
+          "07f92170ba6c8c0c0fefd7c8f545a09c1970eb03248591e64b7d9146df62b664": {
+            "value": 30,
+            "name": "Jelly Bounce"
+          }
+        }
+      }
+    },
+    "KGR-063|3c4885a0b836e01d34fcaf30a4bb42bccf0424c959f5cb983e12361b621cfd55": {
+      "code": "KGR-063",
+      "revision": "3c4885a0b836e01d34fcaf30a4bb42bccf0424c959f5cb983e12361b621cfd55",
+      "facts": {
+        "chargeValue": {
+          "9cf92ee0ec94137987e7d6feb3db1b0bd9d144fbd239212774d9a9ef6175dd9e": {
             "value": 1
           }
         },
         "summonCost": {
-          "9285c7c1351b8d0cf5bb37ec8a56208749a464a15d0fe5880f66999a2ad4e09d": {
+          "e72f1ced993aa387b0a40718faef9d1ed392db29d4cfde35fa1b75d73a929301": {
+            "value": 2
+          },
+          "b07f6623006f99caa556236c3c5ce5959e544ab7dfb3e5f8650e8443e1f4aaa5": {
+            "value": 2
+          },
+          "fdcd590cd0d24db5a9db9d4d1da7cd3bb2496930046a5052627f846cc4d94c55": {
+            "value": 2
+          },
+          "2ab5aeb128f71b56ef32f37146177bb032e633cd0cb9a55aa45180257e957e14": {
+            "value": 2
+          },
+          "9ecfe364a7742dce9df61e77c8150f7eb03f398fb629666c4222d3dfdc1dee2d": {
+            "value": 2
+          },
+          "49378c5afa021f83e0ce53a6bcd37ad0f39646e7b99004ca5549692ddf50db84": {
+            "value": 2
+          },
+          "1fb4af2c4f4a5282df57f766b666c346d19a6586321d89be1849c4c0fea27296": {
+            "value": 2
+          },
+          "c69335e26b102ca2088cb75641e872e735f5080076e498cfb8ab4c4cff77cfdf": {
+            "value": 2
+          },
+          "d4d326384adf918b771e7c6f4fa085c655a03e1aedc1fc13d63b8d92aa601e5e": {
+            "value": 2
+          },
+          "171a13a8f9b7b3589af135a867e1fee01d2bd5f2f92b22115dc77d3bfff8240e": {
             "value": 2
           }
+        },
+        "skill:0": {
+          "baa299c6442d963d88c7c389e6e4a27588da28c40586008e4fa047bc73fdf423": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "41d37791d213579809c43f155308c4bb52c94ecd78d2a573b79ecc982c8e567e": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "80622a5778cfafd688afddd0b45fa9a188b2360468ac736bedf82ccb7d748675": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "685d24c5cedef6368e6ffc8da3b991a99456569f78b353d72766397217515404": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "af90c899ba4b6239d4e0ea5476374793fe399a5dfa5d52ff7913ca71bd703058": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "285bd916f1399c15fe42a5a473b4c1ca01eaea1183833e8306484773f2265926": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "8873069fd9d37ce228e120a2d3a8f5a59cee917ae322e1771855cea344ddf9fa": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "d477f8bc6528f679417f39330a64a2605268ad53e8ef66c65cc6628ced564b21": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "999a113561a86da26807e810f9067359973baad7d7d8bdc3449744efb9ed5890": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "07f3eaf9eb03e4a2c5286d52ceb0cd39380310f981aa71d402f81ff2b6df1e03": {
+            "value": 80,
+            "name": "Violet Arc"
+          }
+        },
+        "maxHp": {
+          "6ff2a179b97125c0591fb25e932a191af8e8cf391b9c7d19e8d829d3bd39d591": {
+            "value": 90
+          },
+          "263c96cfd83f6f8c626f18e35880c42104526b704814160e93b66c317eb4b41c": {
+            "value": 90
+          }
         }
       }
     },
-    "BS-037|28e37b8ccda756dbf7418153daf862a1232d038db3b2ef7a0d4354f3b9da8215": {
-      "code": "BS-037",
-      "revision": "28e37b8ccda756dbf7418153daf862a1232d038db3b2ef7a0d4354f3b9da8215",
+    "OSH-056|4603c32d4731f7d782bd7247f96feb681354aa54ec41e45918bc59f466cbc9ae": {
+      "code": "OSH-056",
+      "revision": "4603c32d4731f7d782bd7247f96feb681354aa54ec41e45918bc59f466cbc9ae",
       "facts": {
         "summonCost": {
-          "de26facb4d9d33ad3491b990e8b0573911dd778d1992b6ac428032d31b306262": {
+          "ed36e74aa7963707783446a075269ba534fb88f3cb6442f63289e9d820b28e6f": {
+            "value": 2
+          },
+          "b3a7165a5385fd8e3caf6ded9eb3f740555e8c59e473a5df9cc03870a1701fca": {
+            "value": 2
+          },
+          "f518b5a2ab07d7ecdc31200cf85a3b1ca227682cd7fb37f689d1238b3542fb57": {
+            "value": 2
+          }
+        },
+        "skill:0": {
+          "8e5b0281a899a6308fa749c2317030257b3d531872d5923cb58a1d5f0927483d": {
+            "value": 60,
+            "name": "Eureka Blast"
+          },
+          "0784c7d1997481fc38485dd0fd85eaf93ff5b41fede311465062b77715f300a6": {
+            "value": 60,
+            "name": "Eureka Blast"
+          },
+          "30cd1ffa36027d4acd236effc64b4819e6290cb160cea4e242e9fec994b94c89": {
+            "value": 60,
+            "name": "Eureka Blast"
+          }
+        },
+        "maxHp": {
+          "c677e37975961bc7c49d15fc5fb4ad5af96afccbfb821239629b27765637876a": {
+            "value": 90
+          },
+          "27438e8943ded212a7c229c722840c6e115b56294225fe49a4fb9b681311d3e5": {
+            "value": 90
+          }
+        }
+      }
+    },
+    "KGR-078|acb3343682278d9da8207e810e741f6daa560ca2bcf04cacc5f820e1ec0866a4": {
+      "code": "KGR-078",
+      "revision": "acb3343682278d9da8207e810e741f6daa560ca2bcf04cacc5f820e1ec0866a4",
+      "facts": {
+        "summonCost": {
+          "8d1dd16cd46bb6eb5cd4d7721388bbe8745a979d152ba0beac3c0e8ef7c90015": {
+            "value": 2
+          },
+          "add969d1ed5cad6a50fc6bbb00c15ec3080c30aff321c6ab3022ce3da8a24683": {
+            "value": 2
+          },
+          "e646320a8c832cbf666ca422c8c80309a5e84b2f9d6b3d72553d3432b5aa3dee": {
+            "value": 2
+          }
+        },
+        "chargeValue": {
+          "f1f30491aaecb64236f175ab0e03056535c332aabe818c97928e6e9b8f1b9db0": {
             "value": 1
           },
-          "cb29fe442066e6d90fd790905539996cf9cf89d12ce196e48dce3fff8b75bb8c": {
+          "f2a79fcb2fd6f71a6ddc665e50bf954ba2bbc060b18317c08e8ef4b4d3fcd041": {
             "value": 1
           },
-          "e0a1597d76cd7c19ebf7835db110aef26be1347629233e8fb9eaffdcc1a276d4": {
+          "0795565f3b9d8c9432d71507359b57dcf0d50b0b2ff4221d7b8971ad67203a98": {
             "value": 1
           },
-          "e1303dc1d6d5e65378d82166a3a3363ccbc934a521ab0e20876122b033082364": {
+          "c977e22369ef1e8c4e4cb87cecc730461c14d743131e011af0ad87355e264c1c": {
             "value": 1
           },
-          "3f00a9df14ba32f1c0a98d9db42d08f045980ef94f7cfed9579e89d6b81df838": {
+          "cc245ba779a415d5db5c12315ea32a0f7343bbd2ff7c6f1317eef93078462cae": {
             "value": 1
           },
-          "1b0a0354cf7953184abac31e2e330ba11964cb7cb25f5982d11a857984edb651": {
-            "value": 0
-          },
-          "874d1a3d15bc5975b457f2c00b9c704844708416cc3445eec3466ab8ed3e40ec": {
+          "4784babf1f08482658890f413069acab158b6645d9f8d43c4b73070ee930428d": {
             "value": 1
           },
-          "d73ca67bbac6d4fdebbe5459a890b2983af5812d95999d21fa4919239deffd81": {
+          "ea6bb6eff928b7bf4bfd7a02adb42c73f017c70e57ade4c466592036e9c5901c": {
             "value": 1
           },
-          "b93e832a1fbb5a18f69b7b1a657decec42729b7dd76127df096697110b04de9c": {
-            "value": 1
-          },
-          "af9f03a14a2f4f508de9489770f6cad7a7b46b3627c172d5c4b3ce5bba4ec15d": {
-            "value": 1
-          },
-          "83939bf42cc645e1acc94cc264bf94f4d4f09708bffe8dfb5425f8dbe98fa288": {
-            "value": 1
-          },
-          "7621ec6983d6bf20744c30e9cc98220f51143050bbe22fc39041c9244c1532e7": {
-            "value": 1
-          },
-          "edaf54dc2b2e3ad272723ef98c81be79d523e54797da43a8969d71109a780c39": {
-            "value": 1
-          },
-          "f1ad17355a59383457892b1fcc8c797b120ffb1f11811f180f2ab81590a3301b": {
+          "63c148deabbea070616f0794dfa15730a0c4576da1f523aa8848f6e7b9d5df47": {
             "value": 1
           }
         },
         "maxHp": {
-          "c73a72571a326bab6cf7ac931ded4b17f073588a6d6127205a800d18c04a3e11": {
-            "value": 80
+          "42be800a49c36ccc414065e38f16ecd9804af94f2cf6e31f9e5275158b5c98ec": {
+            "value": 100
+          }
+        }
+      }
+    },
+    "OSH-066|37844f5124069651e17c777d21d01676d0ba44f2e6cbf7871e7ff4a8ff2e7a42": {
+      "code": "OSH-066",
+      "revision": "37844f5124069651e17c777d21d01676d0ba44f2e6cbf7871e7ff4a8ff2e7a42",
+      "facts": {
+        "chargeValue": {
+          "a3853f54819988939c67138366dc814274df7e98e02337225a273147514cc7f7": {
+            "value": 1
           },
-          "c02ceb687b72d9cea1959d610e85e7b077b693dd1ab2370cf7229279dca42e1e": {
-            "value": 80
-          },
-          "de6dc2439bc4ab3b4bb6462609d3f79361a388dba0e9eae049fe916d0a7b2f18": {
-            "value": 80
-          },
-          "3fb9a03c0a6d3a457f484d3de3f74e8670ea8b18fab8fa45c41a238eec01cb5a": {
-            "value": 80
-          },
-          "25ece09196a0d9871c4bc19971ead6b5957eaa4804dfdd5ae86a9a5041cecdb4": {
-            "value": 80
-          },
-          "adeae51cd8cddfa4399b98b9547794c1df48607192f2beee3049a6f717eb3213": {
-            "value": 80
-          },
-          "1962574f445fc919d6cdfaa8156765fefc61d9ddb3188efb0e9a8d29364e5695": {
-            "value": 80
-          },
-          "a65a23a6f343fa4f34aa93d284fd56a1d4bd8fca983b310083f20b10f1051fb4": {
-            "value": 80
-          },
-          "bacbc7e4f25e53a41cab43afdd0d0c7b2694d58f45e90ba1d1c2cd54cf7121b8": {
-            "value": 80
-          },
-          "8a233e6720ee4c7ea45d481dfcf48274239aa777a5cc7287a9ea2826e81cdfc3": {
-            "value": 80
-          },
-          "7fecc5e88eeba2bfd646aa3bb5fe567607a8104d2159b3c9c1b55ce108f75ab8": {
-            "value": 80
-          },
-          "83092d843361da08cae1994bc357e3a63780a47aa97f05e33a3f6b7039a05e96": {
-            "value": 80
-          },
-          "89a38ee68850c1fc0f18fb1761a8cd5a9f0d2c5af7a1f5799197151ff8bc0783": {
-            "value": 80
-          },
-          "fd3ff34a7e3d256e35e2b0cdb7871c14fc6a7359df7235d2eff3f3acfdb27188": {
-            "value": 80
-          },
-          "1d10d5ef19c18c1bbe65405659cf70ca3a729f6abdc18d0b672c8f857137f23b": {
-            "value": 80
+          "991e989e7c3c1a490c5a0e26dcb5680559d25d3be4d5b2f5d3d118d968736c01": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-075|e9d48dbeeb6f540a5aa449bcc7889189c5734f5b3e8098cc17f6da82026ae010": {
+      "code": "OSH-075",
+      "revision": "e9d48dbeeb6f540a5aa449bcc7889189c5734f5b3e8098cc17f6da82026ae010",
+      "facts": {
+        "summonCost": {
+          "a7969cd9a8f70ea68e327f9ef20b2ac57ef7a6cae69160f18f7018137cb9cb32": {
+            "value": 3
+          }
+        },
+        "skill:0": {
+          "f4ffe78193edf92cadc79cca8939658b3496f67744eef264ae1e0351eef2ea45": {
+            "value": 80,
+            "name": "Brave Slash"
           }
         },
         "chargeValue": {
-          "b43bc2985b05bde0c1bfd9ac8065fc458d46f8e0a45767a2f56daeb5b0a68ea8": {
+          "e679b4a66d261e0bff6beb63978a9fb8d239ddf1aefda4c232330fcdd0fd9c7f": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-008|d20d2552ed6ccfd7c37f888675e9dfaac1f96517fa43f862d7daef847db030ee": {
+      "code": "OSH-008",
+      "revision": "d20d2552ed6ccfd7c37f888675e9dfaac1f96517fa43f862d7daef847db030ee",
+      "facts": {
+        "chargeValue": {
+          "c3e47711044fe3662d85450e5f43f8165331df9e9d22f7603534283d460fdce9": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "648d61ae1fd5b7f0a864c561f13f10e383a4af27d32a607eaa37306efc36764c": {
             "value": 1
           }
         },
         "skill:0": {
-          "539c8badc0d73e272a3065be6e12f223b4e7625ee71da2685945eed3fe48eedd": {
-            "value": 50,
-            "name": "Blossom Roll"
+          "f0313fa76ffeb7641da485636d63537a33a53417722bdc726d365a04208f4cd3": {
+            "value": 40,
+            "name": "Puddle Splash"
+          }
+        },
+        "maxHp": {
+          "3c90a86d83dddec7db8fda22e54c99ae6029950b235c4c241a2d072c857fe8e4": {
+            "value": 90
+          }
+        }
+      }
+    },
+    "OSH-057|f8ba07cf4749ebc026427b034927f8048419b42a344f94a5c9c77f75f878ab7c": {
+      "code": "OSH-057",
+      "revision": "f8ba07cf4749ebc026427b034927f8048419b42a344f94a5c9c77f75f878ab7c",
+      "facts": {
+        "summonCost": {
+          "aec7cb6527d4effc0771d067d262e7803ea9bc8256a9b7133fe2ed6bfffed052": {
+            "value": 3
+          }
+        },
+        "chargeValue": {
+          "c318f361981d716ae311ca29693040c8eaaad45aac08e98d20f56396518f0777": {
+            "value": 1
           },
-          "84087121adbe9926dc1cd84f00451173ae727d6f754909c22b003535aecdb222": {
-            "value": 50,
-            "name": "Blossom Roll"
+          "fea3820e8b121d5168f776cb3074f43c998804f0240bb64f8f03edc8ab2d88c2": {
+            "value": 1
+          },
+          "63346b2413725b0504c2d455dd6c5c07c6023e648cf72d240c91087062f8488d": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-001|1a25160058342af72d089d531d65d568bf78a2d4c4a065070a8b37fbc8dc6833": {
+      "code": "OSH-001",
+      "revision": "1a25160058342af72d089d531d65d568bf78a2d4c4a065070a8b37fbc8dc6833",
+      "facts": {
+        "chargeValue": {
+          "6c43ca9b410c0f08844c90f1c1887362d35354b93da538b27cf2fb120da170e7": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "862106fb1fa19534e46d87ac1610b8d4f2b7d29b58dfb1292b8b097ec119811d": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "18c2530e5447e7bfea44e9c675a1419b8cced912ea700a0aa449d8625d1056d7": {
+            "value": 90
+          }
+        }
+      }
+    },
+    "OSH-040|014957e508f53e6c0ce4ad025f7cf6c865171b4d977307116fa6de2c15f5f0b7": {
+      "code": "OSH-040",
+      "revision": "014957e508f53e6c0ce4ad025f7cf6c865171b4d977307116fa6de2c15f5f0b7",
+      "facts": {
+        "chargeValue": {
+          "c07b9afca5c46d9a6f87de4e29fef67b04076849b5aedc2b038ac6c86c566fdc": {
+            "value": 1
+          },
+          "475a8022e073ca85f7dbb58b7f22aa8427a0f477547461cf904e7ba8dd167014": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "41795d2752c6bdd3707e0cf7c460d299a95a8ed70247c5983f4406897b31bc41": {
+            "value": 2
+          }
+        },
+        "maxHp": {
+          "974f6a8d99e8d2a165bbbb0d97a91a53914a0acf31a0669a995cb7f06a9f5efb": {
+            "value": 100
+          }
+        }
+      }
+    },
+    "OSH-054|1b101b90645d9f22c44ce11e4770f2b4fb0d75bebae356109b99d6b103241de6": {
+      "code": "OSH-054",
+      "revision": "1b101b90645d9f22c44ce11e4770f2b4fb0d75bebae356109b99d6b103241de6",
+      "facts": {
+        "chargeValue": {
+          "ee768446df1324d94254f66e351e07525513bb863cd60bab893d06175bfd3218": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "fbf730d73d040afa2e4376a67a1c4d6bd305f720a6879aeebcde8e6cf563f264": {
+            "value": 2
+          }
+        },
+        "maxHp": {
+          "f2566fe6f405e46207db91da84b0be7488c8aad9c7ab7f99132b57f7a45370e4": {
+            "value": 90
+          }
+        }
+      }
+    },
+    "OSH-096|4d2ef6a19e5a1c53ee739f66d4a6bccec73d01b579e9a6bfab5db726bccbe095": {
+      "code": "OSH-096",
+      "revision": "4d2ef6a19e5a1c53ee739f66d4a6bccec73d01b579e9a6bfab5db726bccbe095",
+      "facts": {
+        "summonCost": {
+          "686dfe69931cdec4a491cf8f9244281d585be0674c98eedd106e5116da06477a": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "KGR-083|84ae838ac56ed47b7fdc2d43ba62866cb5e628d63ff4610c7ba53fe51acb6a1e": {
+      "code": "KGR-083",
+      "revision": "84ae838ac56ed47b7fdc2d43ba62866cb5e628d63ff4610c7ba53fe51acb6a1e",
+      "facts": {
+        "summonCost": {
+          "2c7226d6a3767681af27f1622fc488b2fbe9fbafe293d11ced00179080ffca6b": {
+            "value": 3
+          },
+          "8332851d0910a1eae0c1cb487ba14641a4321942ea3bd16c767b740b3a6fd048": {
+            "value": 3
+          }
+        },
+        "chargeValue": {
+          "1b9d7f86c4b82c9b69a8063281a73d3e1873eb32459c833b6798a2a8e77cd2f5": {
+            "value": 1
+          },
+          "0ebdff9bd9c4c4a93e5c87434089a911265498da19aaf4f866015f48174a6ca5": {
+            "value": 1
+          },
+          "1c251d794ec325ce83d96863e31e1eafa89353ba2a19f20a95768d73a70ee108": {
+            "value": 1
+          },
+          "fbf1bb3933d06fc92f098b2e7c10cef9e7820c5bc16528f807d2083331fb8f2c": {
+            "value": 1
+          },
+          "d530e44a910821bed95f25976cee6ae5ce21e4e5046f5da630e43dd5d956fddb": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-078|84cb3db4bd380c3084c58d6337a83cb27e8c2fc7640d51e6f955933218e3d7d5": {
+      "code": "OSH-078",
+      "revision": "84cb3db4bd380c3084c58d6337a83cb27e8c2fc7640d51e6f955933218e3d7d5",
+      "facts": {
+        "chargeValue": {
+          "0fbd57f935a48051f0641a3d76f578865bda1e050d654a42997f5acbf4293232": {
+            "value": 1
+          },
+          "2e27b563b0897f26f9d24f65b8b0e9a94f615c6ef232acd7e8ae68cf23f33a7f": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "BS-040|6df087e9b94156819fd229b7a7ddb563beb48a9000cd3e4faca37fb6b4d0fe0c": {
+      "code": "BS-040",
+      "revision": "6df087e9b94156819fd229b7a7ddb563beb48a9000cd3e4faca37fb6b4d0fe0c",
+      "facts": {
+        "chargeValue": {
+          "e46c1935fa997ed60dc279667e85d363bf0472f91ebfdcbd70ec0617f17fa547": {
+            "value": 1
+          },
+          "1e2e89649e3cdc53436b5c86f72e03da6c3926accf65438b92a91098c92ee51c": {
+            "value": 1
+          },
+          "48c7c8e59be213435c71d32eb9346f8f977be85cfb14c31969f9f2dd4833a4f2": {
+            "value": 1
+          },
+          "4ba949725bf4df0740c188ee7eff400bb5da252b3a60809b41161685ba26823d": {
+            "value": 1
+          },
+          "4ec6b2b3a2290ead203f146e27d744d51e67a621d3357999391d757fe3bdaa87": {
+            "value": 1
+          },
+          "72ef86b59369b54f99952b8f7769782669af313bdf3b0c5419ee57ac6b60cafa": {
+            "value": 1
+          },
+          "4fcc012dc39dec5c10d2e3d2490b25470220a1b1ea455d40173c3f523fd5734c": {
+            "value": 1
+          },
+          "61f42d97ee15739d8e9f194897726c30c30d809774f7be6610e5c62bc947eacb": {
+            "value": 1
+          },
+          "2895987defbef287f50b38e75c8f6932da6912e02bd494faf29e59223aecea43": {
+            "value": 1
+          },
+          "ad286a18644b967da563039774be5f915c61dba3abad456528159b51d31b539a": {
+            "value": 1
+          },
+          "86541932ef5f691a69a8d7e832bd79028cea14495790ed8fdd023e26ed917b54": {
+            "value": 1
+          },
+          "543c1af98cb2202568cbdf60c01a3f3a8868deca345ece2c0e206225c51b21fc": {
+            "value": 1
+          },
+          "a3101d5152a5e6e24c382f7bc9a4082157cb938385157e963c5b832efb725006": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "3c0c5a3a70ed87b332762ae175cafd2bd9f1036b90cb3af6298f2b09be6ef7f8": {
+            "value": 3
+          },
+          "61045e0be481a136d56c4198dc8ac8422648842783b0c0185978d9e344d70683": {
+            "value": 3
+          },
+          "b1d5ddb2bab3cd7fb2eadaae646d8a4839bb6c5ef355fe6518af886bd5ccbdff": {
+            "value": 3
+          }
+        },
+        "maxHp": {
+          "0c406f8e7dd225e5a82fe32dd35fb487a468b75e38d3c406ccb90d42a298bf44": {
+            "value": 120
+          }
+        },
+        "skill:0": {
+          "a0ee530c9aada1aac02bfa94b2c75a44f6acdc6a5ab3c6626c31573168a6b229": {
+            "value": 80,
+            "name": "Sunny Zoomies"
+          }
+        }
+      }
+    },
+    "BS-028|54ce0ec8b89279aa5450989e26d8eb8ac8d56c5b1a1a51adb8b86eb8dd69263d": {
+      "code": "BS-028",
+      "revision": "54ce0ec8b89279aa5450989e26d8eb8ac8d56c5b1a1a51adb8b86eb8dd69263d",
+      "facts": {
+        "summonCost": {
+          "66e53822f8f8a471326f72837ba3a7613c347a411d969a3157d54034bd171e71": {
+            "value": 1
+          },
+          "299a3acd46ad5e5c7994576b8ef8d96f5072e3c84cc5abdb6716f10c09adf6ac": {
+            "value": 1
+          },
+          "1c8306024edbcb283faa9bad8dc6ef2dd78a51c6690040eb684ded8bfc709886": {
+            "value": 1
+          },
+          "0a3e55ae4ae795b32d1cd3fb6e99f6fcb4c7c4989dac1c1a6f7b15dbc3c10ff2": {
+            "value": 1
+          },
+          "b88523fca53bf3383ed781a070800ab59d7b156246d3cfdaa01e55286db95487": {
+            "value": 1
+          },
+          "3a332208ee91543230737f2934db2a837b75c37785c62609087e68d85bc4fcf6": {
+            "value": 1
+          },
+          "261d115481580d79dcfc4ad622f3a574956c37e90fd9910f805c58870528353b": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "49d77aee5d4207daddf61591c361310b4c9a479dd5da164951281bbdbe01d7d5": {
+            "value": 90
+          },
+          "878e1bca1fc308959ac7f02c7533b2436bbcd13febb78f031d460d081f32d9a3": {
+            "value": 90
+          }
+        },
+        "chargeValue": {
+          "b845f3833d5de317dbb1e804cf89c964b0338e73b16d075dce78cd83b4437aec": {
+            "value": 1
+          },
+          "b0c5ca43124d63a6aec4708d005a1607a13507a15ed94b090a21eab391d00a1b": {
+            "value": 1
           }
         }
       }
@@ -1036,35 +1491,347 @@
       "revision": "cf1c556f34ab0e89c6a39e2905859b306519144c597225df2611baf42af8dc95",
       "facts": {
         "chargeValue": {
-          "53ea1afd97099ccf5157518308242c451455e1d2325ed6a060e8aca78d7cb168": {
+          "74b047a6cf976927c1050b2cb94af967a0f4884c13718fe3c3a49fd26e4c72f3": {
             "value": 1
           },
-          "e0f630167f43f9df11adc76f02a4b3697f59de9fdbdb2f741f55ec09b7660b98": {
+          "964342a3a78318228e522815336e24ad1ce4e392b129f40ea09b7eb3969609fe": {
             "value": 1
           },
-          "5b5335d0777e853d13c0745a42a6c5ec48aef3b32a0bfbef3801b098fcf5c176": {
+          "d0d364b12c317c10a7617f83ca7967f01f56f73a32c32f0ac84adc5b7ffae685": {
             "value": 1
           },
-          "bf4acd44f82620bcb26577556c92356c1ec3f7496eb1a4b4e37437070c2168ba": {
+          "4969a393285df78fe0ed2414e00132f9e7d2df67b05033fbfdbe4af6bc8380c1": {
             "value": 1
           },
-          "3c509a95947defe7c250e2428319cfcc6204b925929591247171d25b27f29d5e": {
+          "c56e59a5f519daea634f8f9bd2c30c705f9a5c107b30882c08daa542d9c55a91": {
             "value": 1
           },
-          "c69571c62fb4edc9f1188dd13322a9e97925d92753c5435d0aef68b84d8455a0": {
+          "9be42f1aea2d007e06ddc19f964f66c86f12970729399eae928cb9b162c6b900": {
             "value": 1
           },
-          "a15f9b694098e843da30dc8ec8d22a7be6eaa616e522653e2122f8f7e581be99": {
+          "e0b59ab10b73044956d4cf1d113da87a4a6f97439e1014fbd1e8ef799929c925": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "BS-050|278b379686c7088fefd5474e580d853ecb67d9c9a6751d5157bfb9b4145f9b41": {
+      "code": "BS-050",
+      "revision": "278b379686c7088fefd5474e580d853ecb67d9c9a6751d5157bfb9b4145f9b41",
+      "facts": {
+        "chargeValue": {
+          "44ff3a40a9e7a8ed0c1342c23a51e47faec36b856a8f3c566dcc7409c1efd884": {
+            "value": 2
+          },
+          "6dfef5052e6a6c8c0f0b7b401d2ffc63f56aa82ea618d727fcfeae1f1a31f6bc": {
+            "value": 2
+          },
+          "ab31b82ea2d86daedc1b6f10167e6218192ced83b61af3f399916bea8b580aa4": {
+            "value": 2
+          },
+          "b13e01528b50471746fed3c49fdc8b16f2ddf9271f079e63a13d1bcb29369660": {
+            "value": 2
+          },
+          "49dc0110d393d5bfc8c579ec4536a64707f9af6be00197d9588fbfe6da2507a7": {
+            "value": 2
+          },
+          "2b833e3862887f151f78ae98210d90b5a8f2c013c275985dbd144901cb38ea8d": {
+            "value": 2
+          },
+          "b50a8e0b32c2acd44ad5aef18a4594fa60f66bd4c3d3a6053e244f40ade83b5a": {
+            "value": 2
+          },
+          "54fcf517d622741d55246d4dce6446251f95b78edc524e7830b7939546d9d906": {
+            "value": 2
+          }
+        },
+        "summonCost": {
+          "c08936dda2008d0bc29d952d1567c178fdfd1664ece2ac7ea65c8ad1f68fc988": {
+            "value": 5
+          },
+          "bc5b6ee4b5f63655952d2a21830f44af015d88b3abc9459a4d3ec1d7ede12770": {
+            "value": 5
+          },
+          "7aa76751caeed0c2616e707138b5f57da3604f45400f38bde18387c29b3764de": {
+            "value": 5
+          }
+        },
+        "skill:0": {
+          "9d558da7de6fd735d954b3a5651561cfaa07a64be82aa7be60eae169be2ef8f9": {
+            "value": 100,
+            "name": "Cozy Nap"
+          },
+          "721772356cf75d0e75b2c18cd78dc145b167b96b60529b5f2ea0aa0051c36ddc": {
+            "value": 100,
+            "name": "Cozy Nap"
+          },
+          "bb17a4d352eae542ad9b50b1ae33a6ea1bcf4e9d3d49a7a9801d3dde091e8991": {
+            "value": 100,
+            "name": "Cozy Nap"
+          }
+        }
+      }
+    },
+    "BS-038|a9613361666623de4df28c7e09656115e75326f859760b55b1c9714514fc40ad": {
+      "code": "BS-038",
+      "revision": "a9613361666623de4df28c7e09656115e75326f859760b55b1c9714514fc40ad",
+      "facts": {
+        "summonCost": {
+          "8f54e829eb4531365783cf4be619f120cb4242dc88eddba2d384e1ff0117c49e": {
             "value": 1
           },
-          "3669c634cfa40a50ae0571fec7c450e0f0f5948d655e9aa69f4b94578bb841cf": {
+          "0d2f81b7f26baa0b8896e363e299b1c05930244038303f4b7b85e8523142c796": {
             "value": 1
           },
-          "61bb9cc099e6b3082ef449824db27bd3f8d2cc0fb60b22e3ad136be58e9ff25d": {
+          "4079c6dda87c02d1287879cee689e75411a176f3e295d16fb78375a8d39ca05c": {
             "value": 1
           },
-          "31c680ce673876bc398276f95b0abde36253057a3d66350089d4bc9beaeeb33b": {
+          "b2863756d847962e9815761dfd3800515d239f48c0f74e1170ff37472ca3dc84": {
             "value": 1
+          },
+          "7d39d4e95b580d860358e0106b4033d76298f06138ed5f9185fd0438696ba0d4": {
+            "value": 1
+          },
+          "11ff2070ed2e489d5b34008fbfed3ee51ee6cdd43323de07eab1e05eb97f504c": {
+            "value": 1
+          },
+          "f5a143dbc5a6dd0514fec89a2715697bd5dd9dba8336a18fde8e718273acec39": {
+            "value": 1
+          },
+          "a1b94b382b1066a17c266b0de6a4988b6f9ea17d7b4d7e274e03f2515afb0aaa": {
+            "value": 1
+          },
+          "9edc10161891caf185ffb049fdc4326a5ba408be639702ab215c595cd3c8e772": {
+            "value": 1
+          },
+          "605a95eb74661f591842b107c628ed2040da3cca1b78f4a606573d75c3dcef38": {
+            "value": 1
+          },
+          "c8d00d72bfcee22edab79b938a61133694236a35d6e636eb9c2ff6c2eae5afd6": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "33b1643c04eaf62117dd052d4ca2f3efb57368ae3cc28f51e30a314da602502f": {
+            "value": 90
+          },
+          "fe20efcbd3ea493b593a5c17ea327777da37434984c8df90ad4b0fb3b523e131": {
+            "value": 90
+          },
+          "6538e4ca2972afcb0c7c542fd44747c77dc2304a48e3976ec8c412b28c33b208": {
+            "value": 90
+          },
+          "cba2ea6b062dce785bed7b6c487e05636d33f534f90ae4587da69b8e4091169a": {
+            "value": 90
+          },
+          "38f9900c170afcb68f3889dbc391854274f935cb092d0bcfac15f817e5950790": {
+            "value": 90
+          },
+          "bddc926dc5c5bd3ce1f202e2e3cbcea69e3f46e6eb2052227feec3bbc112e158": {
+            "value": 90
+          },
+          "b376ce011123c9951495ce62b7adff7e600862f8854cfd52c245c5207d692600": {
+            "value": 90
+          },
+          "2c402424c6ab9209eb3e454a5e979a693a0bdc585c4ff20285f5a31787e6b390": {
+            "value": 90
+          }
+        },
+        "chargeValue": {
+          "bb8b24bf5065d66ac1dcb260100083f8477295844d100ab5edd2ac48509805b1": {
+            "value": 1
+          },
+          "7b812d495f760093f7cddaaa639bc84d43e9cf3dfc524c2a62ef0246a9113d25": {
+            "value": 1
+          },
+          "e3ed1219150cd26a7fb790a688ca93285e0397f5652349e63a7fb92f19068046": {
+            "value": 1
+          },
+          "00f766c0c72f8733b9cc286338db464cfd1613335b922d806d587de7140fdc5a": {
+            "value": 1
+          },
+          "9e19c1e63cc9cd810b72bf76bdc2c2a90b722041606d56737cf56dba801f94a8": {
+            "value": 1
+          }
+        },
+        "skill:0": {
+          "d2fda28af9d1500d26944ac1024cd32510047c70a5804dad189ffb54202bd88e": {
+            "value": 40,
+            "name": "Cozy Nap"
+          }
+        }
+      }
+    },
+    "BS-047|838d7066aae05436ca88b1f922ee9c0c8457b5e2166448e1e7479ffaa2d6076a": {
+      "code": "BS-047",
+      "revision": "838d7066aae05436ca88b1f922ee9c0c8457b5e2166448e1e7479ffaa2d6076a",
+      "facts": {
+        "chargeValue": {
+          "d1b9e61f42a81bda15eaeaf7627cc7c430d955eb0df40e4175b26ac65433bfce": {
+            "value": 2
+          },
+          "8be0c00b21207c29d3fc3c13d4bf013b59fad549ab5aba322805ba03a6db9cc5": {
+            "value": 2
+          },
+          "9abf27fd1c06a21f26a418d6203175697ffbe6920798098357c15d4064471e73": {
+            "value": 2
+          },
+          "a7d2b31095c7c63e2f2c4f4595cf47e0463a8d9629c561af612092843747d004": {
+            "value": 2
+          },
+          "089265a75108b6c6ee7d70acc030eeead6a642c48957b57215253b2dce23d5a1": {
+            "value": 2
+          },
+          "7144fad030c55d440793b9229f0270f5798098abc9a9eef70fe30fb1cb73f849": {
+            "value": 2
+          },
+          "a821dd97c02ad103e5f7712ef307e631d33768875348b18400037593d3ebc698": {
+            "value": 2
+          },
+          "b84f96f8310ac0206b5979697f7cd05ac931e625b3829c202e5d8ec439a6807e": {
+            "value": 2
+          }
+        },
+        "summonCost": {
+          "dd7c2e20364028788934414f930a1d34f182d7f1a5765d2ea43c9a1e8ecded42": {
+            "value": 5
+          },
+          "78d86a345f100e17eed2ac82188b887a9877b529aaa332e64dc08c8188b87e9b": {
+            "value": 5
+          }
+        },
+        "skill:0": {
+          "681361c797760baa225727cb851016299eb8d61166af4a82010f9644a85920d7": {
+            "value": 100,
+            "name": "Flower Toss"
+          }
+        }
+      }
+    },
+    "BS-039|35dccc022bcefc290acda8caff9e64f105510225c6d3d386c026d1b918f82159": {
+      "code": "BS-039",
+      "revision": "35dccc022bcefc290acda8caff9e64f105510225c6d3d386c026d1b918f82159",
+      "facts": {
+        "summonCost": {
+          "cfda955a3d77f78d0e083d938eeedf438e757e324a9ecc51f8c322cd6c67c233": {
+            "value": 2
+          }
+        },
+        "skill:0": {
+          "56b9814df6e7ae0fa0271ce68f33ab54377d42764b1d231942864acae01fdcfd": {
+            "value": 50,
+            "name": "Flower Toss"
+          }
+        },
+        "maxHp": {
+          "a13f0addb9b58d11f45150287d611e1c38da049a0c5ef26c49fbd1007d3ee9fb": {
+            "value": 100
+          }
+        },
+        "chargeValue": {
+          "14fc591e10b07152dadd963c1ab0f7b698ebcc3cca7932bb6698f763c03ea40d": {
+            "value": 1
+          },
+          "6e7f7e7ca249222a912e8c6ab74fa2ee3c54ed89b404bb290eb133e8fda48133": {
+            "value": 1
+          },
+          "6a71d08df85dff0869042d60b8c408b3bf1185bcc71898c6f548897d8c558a68": {
+            "value": 1
+          },
+          "6c7547a187eec102e1d2afad2566e8301f701cb2412e2f0e86d5eb1029706b42": {
+            "value": 1
+          },
+          "07cea0472dfc653e1214901ab73d813fe7dd15b33bb3507a68bde9b43fc320b1": {
+            "value": 1
+          },
+          "34f0436ce2dfc0d7c9808a7f73d81068b1587e51eb62c483e4f70dcc6737acea": {
+            "value": 1
+          },
+          "6d42b39d45ba18e3dc9e10426619bb7cca93b3cb97dce4cc22e0e7e6953fd704": {
+            "value": 1
+          },
+          "17616e66ee499d160d956580205aaa99eb82cce7c9f384034a72b94f5c839a08": {
+            "value": 1
+          },
+          "8f287c771d91aaa69c59e047a56311387471d4d5f39be18aa23f3618d389a048": {
+            "value": 1
+          },
+          "554c9928cc8cff01464cbc3ac7922e2c90edfb62e6f757528b12edcbefbb360e": {
+            "value": 1
+          },
+          "6c594e9604bf884f34aa72acdc9b229f8e103b238ee3f4a5d0313191b8e38bc9": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "BS-030|07b197cc8a0e3874f4002bcda67366e7679a697f733f91b31ff176124c2665b7": {
+      "code": "BS-030",
+      "revision": "07b197cc8a0e3874f4002bcda67366e7679a697f733f91b31ff176124c2665b7",
+      "facts": {
+        "chargeValue": {
+          "629357ccd458081104a6899b9ea3505785b22a367e60a7e03a062eb9e3ff494d": {
+            "value": 1
+          },
+          "a9347c255423f01aad26dce4dda44803e434f7056a5398584d9f87d6f88bad22": {
+            "value": 1
+          },
+          "3e5600ccad2b389e5a71161bfd3ba25ea34f38b9c89bee7318d6324eb95fb213": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "56581c41580c7df3e7d2f181ffef37b5ac30ad27e6a539afa0914dc2af1a6ce5": {
+            "value": 1
+          },
+          "32fa9af9d83036096de2af0263f96270ed28ed6e0b14c68b73e5e1c1cf7b4e5c": {
+            "value": 1
+          },
+          "84d659d87e009916ac7fa0fef0e05883188864ab5b5eceedf39049f6422dff65": {
+            "value": 1
+          },
+          "e1640ec90dd1da15f5d178e28f0dd001da093f13c80e88dcab47efc3df9bc709": {
+            "value": 1
+          },
+          "eb09e2fb566886c7beb9c542f6c110d3ba7325442c510636e8573314a3cf3213": {
+            "value": 1
+          },
+          "dec600146bafdeea2d182da90b42ab0285bc1ecc6ba99d89ccf1a7fc5511285e": {
+            "value": 1
+          },
+          "057fafaf593bbd25a82dcd8df975bb282dc2c7f4e40f18b580290dae328be145": {
+            "value": 1
+          },
+          "1a3ba62f1e06da96d575cc07fc0e7507a6c19ca099da6525ca066a37855e53ea": {
+            "value": 1
+          },
+          "cda06ef83815b5eeead501b92e92325957035c0f0ed17825a8b0172db6159d0d": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "019b0f10317b8b4bb739841e011d261c1b8744fd84842765d1b90490b4a5b937": {
+            "value": 90
+          },
+          "c1718aaf3f0b5b75882cba29406d7198fc0af2c09973ed3463874ed5f4138869": {
+            "value": 90
+          },
+          "0635f5452d04c64f94b800e37437da70f123d3c890c0e338930c190a312b6fd4": {
+            "value": 90
+          }
+        },
+        "skill:0": {
+          "f8475209afe3c2ae6e0663d7a1e7c82d70342237feb4389e9f7582d1923ed1c7": {
+            "value": 40,
+            "name": "Cozy Nap"
+          },
+          "678b03ee3d80357f003c436bb92927b04f75d4b854b260ad359365fcc5867be3": {
+            "value": 40,
+            "name": "Cozy Nap"
+          },
+          "c4ee720ef5f177540175623f75064a5a89d175ce2d9975870f4dc4e9aa55038e": {
+            "value": 40,
+            "name": "Cozy Nap"
           }
         }
       }
@@ -1074,131 +1841,429 @@
       "revision": "87b3a850be0c77536eea0846f97a408aaa91f932cd75a9892c141d1c05bd7f78",
       "facts": {
         "chargeValue": {
-          "ff04ca04d83ec86a5e0101e18c32c78fe57415a36256cc55bfdaa10e0820d0f6": {
+          "2df6b46ad96929e866eef956aba23f98e1f261f44df3c2a88cb6e1d24036bfac": {
             "value": 1
           },
-          "7b533b5d23e0fa9d710480bbdebb6a2633ff63a201868a4e99588e29966e4c2b": {
+          "22ed14c745b6028af88d690d8ff6b8c7b488af7ee80718258f54cb36adb399bf": {
             "value": 1
           },
-          "1444c8bd34579ec4d92ed185005e2788b2dc4e21738c39252db6aca45aa79b71": {
+          "5709cc0df5e7130835c245e0f711302c18e8046af0088ec7fae4f25d75b78c74": {
             "value": 1
           },
-          "ff54481d8f19e09388f7111b28bccd06b0451eae252c1bcf28199898a81e30e8": {
+          "b82e494a5ab3c8d0e6f02b5b506f82b1ed3ba77b3910373cdc670ff056ec81d6": {
             "value": 1
           },
-          "759fd63eafeca5013c7b50af7ee73c70fcd63b6a434066c83b372f9672fc91c9": {
+          "78599de011b3c6ea0d2e74f125250840eb67398fbaf335a5ee00b42ded539c84": {
             "value": 1
           },
-          "52b4796d5349ec5722f9f5692459196151e931e34cd2dbfdc48e52d764229308": {
+          "c27ef9f4123312152a043f69e1329e666213db7b26f27b3d3e3f7cee30e5d2f4": {
             "value": 1
           },
-          "55dc1ed74526857e2148b3d84f339b80f162de34ce1e576bcaa433a8df2a6a15": {
+          "b8da907df81efb5942d53dfe9bb8c75ae2349f04f477469bd2e03ff3f8bccdd7": {
             "value": 1
           },
-          "7302968dc65759507fa50131c051715d7ea851a594c8c11303d6b9b0896e0cba": {
+          "a13f5e92bc245ccc5e49b622f262a342afcbdbb565bd9bbe39f8bf085f9b98b9": {
             "value": 1
           },
-          "5cd198ad9ba9a79480dad61c579fbc21ea0e0a8d4c25c60410ff220d616c8453": {
+          "844611a0d3e3bb55bdde391cba2b87446b63921dee0a6802227a775fb6a6b9f8": {
+            "value": 1
+          },
+          "b4830b06035f937d5fce2fa9eaf9b7a4d0065dd21da579e6cdb07a4ef06fcc3d": {
+            "value": 1
+          },
+          "8dc1251815a12e86d56a96855d27d80319aa6da0e11a093c4f0d1f86ed2be6d4": {
             "value": 1
           }
         },
         "summonCost": {
-          "409bfa7fcd26bc62ef9ed691e6dbc7a631d9f13d09bfabca459ebed1ce8d79c7": {
+          "f4d65d5d3d618947ee25e5b2e5a359a6870ed41c6f2673b232169566af46a3e0": {
             "value": 3
           },
-          "6a00e4f816e035cc7556b43014d07e0a47cf42f94c1e0b1a0498509eab5ee010": {
+          "b052f46afe40235e7589cfa08f6895c4772d49656a6e1faac9e89b4178bfb5d3": {
             "value": 3
           },
-          "900d80afd2b1f8f3ceb1c7ddd5315daf1625cabfc9059ad22c5dda1130878b8d": {
+          "2ca44f58fe191d932dc5c76e6cdb061b5e08bef282e321d2606b2e0e1279da92": {
             "value": 3
           }
         },
         "skill:0": {
-          "f5166474fd9b2fc4a0333bbe57f94a74d7670c6aa3e9fcc55b77ff8d1af92dca": {
-            "value": 70,
-            "name": "Sunny Zoomies"
-          },
-          "aca3a3b3ff93ad8b05399989d3e7ad1a09582d35504f852dc3976f9683d31c65": {
+          "b368bb9b3a15321ea76cba674cc916338369ca764b4554a2dadf8f1508ef0434": {
             "value": 70,
             "name": "Sunny Zoomies"
           }
         },
         "maxHp": {
-          "d42a28418710eda68b51ffda0e5ba8c0bde0f2d6dc947712e9529305ba9c4284": {
+          "0935503f44da5ab4662ad819b823f9a2811f22e155ff040db70a3ec3272c23b6": {
+            "value": 140
+          },
+          "8e7873a25b13b559c63cfa0f8451508f4d5f939b9f454a8d4f8880ce3db4c50a": {
+            "value": 140
+          },
+          "854f75c3d796d9b2357402c3cb3c16131b84cc1d7fbcf42df7b321a50731e036": {
             "value": 140
           }
         }
       }
     },
-    "BS-035|4cd760dd5dcab6106bc893a69a64edfc17e9067922ac2afa72b28b3da32e9105": {
-      "code": "BS-035",
-      "revision": "4cd760dd5dcab6106bc893a69a64edfc17e9067922ac2afa72b28b3da32e9105",
+    "BS-046|e6ca6c9ce91fd90f7009d58b383fb86d5e1b7c292c6f22f80117b40c35eabd65": {
+      "code": "BS-046",
+      "revision": "e6ca6c9ce91fd90f7009d58b383fb86d5e1b7c292c6f22f80117b40c35eabd65",
       "facts": {
+        "chargeValue": {
+          "53b28ef72993096550b5716c8704b44e0ca50fd4cdb6c1b01a285bf5619a2b1e": {
+            "value": 1
+          },
+          "82fe3a4d07d2cf3b81bf82e462e5cf88bf8cc1396d17ec9a2be54ef7c6f22c33": {
+            "value": 1
+          },
+          "14fa69c0b23a252fbd967e788be3ff03045eaf75027290af63cb5f860845ace6": {
+            "value": 1
+          },
+          "a0f9acb5e4f43490e65c394fec794163215005b5dc37aee30e82bf8f7f5126d6": {
+            "value": 1
+          },
+          "b3d89507c6120e45f859b5f68293ebdd6f87715cf75c34e212e1b03901e55548": {
+            "value": 1
+          },
+          "df2da9baadbb39506a2b94ac382547071e34f52e8efe2704406092bca87b21ab": {
+            "value": 1
+          },
+          "59d29e1e0d6687f54dfa590caaac051ef62240c4119e1bef170d669635421fc2": {
+            "value": 1
+          },
+          "1767c7831d5b0342646b530d6bef2e22103185d62f877253d23a532379db45db": {
+            "value": 1
+          },
+          "f60ebaea8384341de9c4fedde838fad160c3c9ca0defa07b1305c46475c920ae": {
+            "value": 1
+          }
+        },
         "summonCost": {
-          "e44fcb0dffe52428b4871eb165414315607ebd27ae635b8976b948faa27b1ad3": {
+          "15d1b811ecb864f32631fad341faff812155e982dd536f0582bb26da03ccc744": {
+            "value": 4
+          }
+        },
+        "skill:0": {
+          "e09a6cc806460982e1ed12b3ae01161853a8cfad59bd330900d26d17c884eb99": {
+            "value": 90,
+            "name": "Cozy Nap"
+          }
+        }
+      }
+    },
+    "BS-037|28e37b8ccda756dbf7418153daf862a1232d038db3b2ef7a0d4354f3b9da8215": {
+      "code": "BS-037",
+      "revision": "28e37b8ccda756dbf7418153daf862a1232d038db3b2ef7a0d4354f3b9da8215",
+      "facts": {
+        "chargeValue": {
+          "17ef8bbf14b9cc794f5e0a432adeea632303a4514cb9804d5a2cdeefac4fe6c6": {
             "value": 1
           },
-          "4079f0cedccf8bf59f19e456c1a3d4358dc1f0b351a4080bda56d79ad588b8f5": {
+          "beaa73a6fb25ca85d7d61bb6cd1f964ff732fbc3d6cc2893e2fc3a66804bf5c4": {
             "value": 1
           },
-          "9e4c85453028b888ab271b6dfe612c49b861a889cb5170ae4a3b3831fdf50e0a": {
+          "cfec262b9c5ce0c90674a56944676cc1d25ee2a878494e894a9481f3cd1b2467": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "6ff8b9884e8b740c92f61d7f1d3c1c1016eeebd9d693d615de8bcb59c8dd2356": {
             "value": 1
           },
-          "60d99b49c6d842ce895b7d8d0909668ca69e7de2cbf41a6f4fb308cacb32638a": {
+          "1fb6eb233284fb0959f1087b6573a9aa1ea3a704aa847d954241072936c23164": {
             "value": 1
           },
-          "07690414443cfca70d45c64b82f2475027dbe55b70961ec2e0e80d32fe1ebb8c": {
+          "1d082470a0107e1e5e17bd42aea4cd894406eaedf979c30e431f09b54ae2e6aa": {
             "value": 1
           },
-          "dac2ed49e0f08bb7a109b15a64968452829dd355e3cd711b062982c4a5c633d2": {
+          "5e559f353f0f9b323dc89c54ee2def758c64db1220847d0ebc9edcac46855c6e": {
             "value": 1
           },
-          "9e68b87a8db3101dbb6b0d16255b8bf39fe52330661124bd8647d2a61c9370e3": {
+          "5573255b4dee749cd5b9f3a56dcf6363585cf766dfebafda1ec327110cd37cf5": {
+            "value": 1
+          },
+          "306dcd9b95caf38689dfd9be50c36ba00a952183da80824b7cd25ddc65c54ae7": {
+            "value": 1
+          },
+          "aa84cf3047e97ad252b08fd7ac19320d4e5d1413302ad62b9607f7f53152693d": {
             "value": 1
           }
         },
         "maxHp": {
-          "682c2590eebbb3cc8ae16a2746ba25ebc33af9bc349c8b7e9eb68909ce1762b3": {
+          "dc9b68914f1355b48bbe3bbf2b6565c1e3d57665125b7f193221ef11ecc1c60c": {
             "value": 80
           },
-          "d491e994780c004ea4259874bacf40d0b7b27873a74e3812eafda9d1e07f6dc0": {
+          "2f5d4bd065684f2caed9d4ed7529a23b6a5842bb060c370348cb34ee236646f7": {
             "value": 80
           },
-          "b1b5488e3b29ed025c2bbe9b5802dba8b7b0d6c5b437f172bf1d49e8f7428456": {
+          "0e8df716819c89e32b47f2b636eccbce62c029b73a4c54f7ef77a3ef4f65bdbb": {
             "value": 80
           },
-          "f0cf808cb180937012755a87f7df590c1d20fe86bfa2977a19c47b86830a32ab": {
+          "5f6e160621f8f9e3215801c110d0cb0c1d7db20c4498a43c1d9cafee6a6a0e1d": {
             "value": 80
           },
-          "916b69afd649881a178126d269a1fe6de3f4c4ca5414eca0f608de3ed8c6632f": {
+          "510729b45dc714b2544b7861c716fc5614aea79e73d946df616ebd95efaa713e": {
+            "value": 80
+          }
+        },
+        "skill:0": {
+          "72e84264a7cb3bb9f88c5a63e3795bd2fdcb431187fd34f33e00c3d32f211c5a": {
+            "value": 50,
+            "name": "Blossom Roll"
+          }
+        }
+      }
+    },
+    "BS-033|e3f6c7931ffea526bed1fa5b5df98a7c55e004cc4d95b47bbe6d0ec723a50e65": {
+      "code": "BS-033",
+      "revision": "e3f6c7931ffea526bed1fa5b5df98a7c55e004cc4d95b47bbe6d0ec723a50e65",
+      "facts": {
+        "chargeValue": {
+          "fd7e4fcd01b0a6a36a64f9cdcf303f60b0ce4f3a1fe79212565b87019d4ec1c0": {
+            "value": 1
+          },
+          "aa66cf36689c0e76d1260401d960cd4cbc2cfb5121c7c25dd4f1ab063dd1e8f2": {
+            "value": 1
+          },
+          "1abd08f863c032ff2477d8a9f1fe5330e8d37127c9b4742d3ef396c1afe4117f": {
+            "value": 1
+          },
+          "c2ab63b98181cc24bbc729ef32573feb4d00eca4351030c74de460aa297eb24a": {
+            "value": 1
+          },
+          "6cd118de6a1a3fe101e67ea34d661bc9d6a771ed9fd7be1148797abf35147e2f": {
+            "value": 1
+          },
+          "562dc555af0a3d8593dbda7331eb0ff70c44af5a033f86d33a8dadd788d602eb": {
+            "value": 1
+          },
+          "0ccfee9cf9ec07cdfe74b63b42f249a82ac50df3f402731fc465ab42b6521b17": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "6e737b8805bb64df190ca329dc375acbdec683385723a254395e31643302c445": {
+            "value": 1
+          },
+          "13f22004a21fc5c37455979422f5b4b93156ced01d72d867dfefa94aee876f29": {
+            "value": 0
+          },
+          "fb79b2fb97d8a520b284b8a28b52a47a43cbbebd8d252ee76e4add6dd8fd0b47": {
+            "value": 1
+          },
+          "60e10db6c0ed920648ac338b5f949285e9b633e23020270e8a18742aaa44a6a4": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "1b2624ee42da9b49561eb7228a80dc61b43b339aaf1839d9a4937cf3e5e7daf1": {
             "value": 80
           },
-          "052077688d4299f1504c6c3d5084d8c9cfd2296556cf94402096fc0a540073a4": {
+          "c5738389e59a8f2bf7e51acb55d303da0269aca2604ad4b1c19510b84f9c6595": {
+            "value": 80
+          }
+        }
+      }
+    },
+    "OSH-079|3169446c5f35d0f5c0c8dd2a765ac6a2f26e2e31e757f813cc36fca533f9dc60": {
+      "code": "OSH-079",
+      "revision": "3169446c5f35d0f5c0c8dd2a765ac6a2f26e2e31e757f813cc36fca533f9dc60",
+      "facts": {
+        "chargeValue": {
+          "1d0bca492736ec13513c5e215714060fbe040663e0e36d0ef430fe50f7ade493": {
+            "value": 1
+          },
+          "3d8e5da771164e7630e681c81254c621f2d0d398788c37104a9ff6777a8d4517": {
+            "value": 1
+          },
+          "df69ac02a0f58431c0b38a9384a0904fc95d96583cfb50f66d42233fdc70d6c1": {
+            "value": 1
+          },
+          "420a9bf16bcbfcf04e81f653a78574fb09557dc78efa5146288e0e8d6cc70b65": {
+            "value": 1
+          },
+          "1dc9f2ef5d4fd9922f0e5b3647f65b09d2aa6d7ed07c976d0cdba14e053eaf54": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-070|cd026b5061a73fd1ebf382bf7996e358b44513ea27198a4fb5500b94276371b0": {
+      "code": "OSH-070",
+      "revision": "cd026b5061a73fd1ebf382bf7996e358b44513ea27198a4fb5500b94276371b0",
+      "facts": {
+        "summonCost": {
+          "f2d4d6f9102b8f468eda13cafebb0023d46417702c04195a9892fdb640219f91": {
+            "value": 3
+          },
+          "78b4958f218c4e7f05a3d2ec483507ccfbdff1c91689b8911b568f55d0463607": {
+            "value": 3
+          }
+        },
+        "skill:0": {
+          "df72c17650071117eb777c8a2ee38599619d97287cab525ad2a2889bf6e40e25": {
+            "value": 90,
+            "name": "Tiger Claw"
+          },
+          "57420945d78b3a872b5b1910cc1c7de1abe6db6b385d766e62ca0b128ea420a5": {
+            "value": 90,
+            "name": "Tiger Claw"
+          }
+        },
+        "maxHp": {
+          "fd1b3ab127b06e707097aeb87e16c9d0de5c42c094a0381e39fdd3b7e20ebfb8": {
+            "value": 100
+          }
+        }
+      }
+    },
+    "KGR-060|a15d6aab2d7351362c4cd0c78fba5d85bd56eb75ea0cd73fb489cdaa94ea298a": {
+      "code": "KGR-060",
+      "revision": "a15d6aab2d7351362c4cd0c78fba5d85bd56eb75ea0cd73fb489cdaa94ea298a",
+      "facts": {
+        "summonCost": {
+          "06500583da93f33669c1b6ba7b1039d2058b351619226a50602a6a8cb5a40093": {
+            "value": 2
+          },
+          "9a5c8ccc3f4c1cf9882026af3b2b3f2f3ff4c869dfea7f2ef1be281f05388cba": {
+            "value": 2
+          },
+          "e586e804eeb958fb646975c4b809e88fd5d13fce3c15695d11f12bde9c771be4": {
+            "value": 2
+          },
+          "75609785c66b6e94cb556460144cd8fd4b789f443b5f8a2817572fe14a3c0bad": {
+            "value": 2
+          },
+          "85f8450a07dbb2653fd2c6b4fdafd97e9d5a2540cb7f0ab0e0f605e1f2edd706": {
+            "value": 2
+          }
+        },
+        "skill:0": {
+          "d1e0cd4cd3a59712fdefe8699bbf8bb9051e05295e852e7ca73fc2f35dfe19e1": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "f21fe6e726a733e3071483a5f9a63642e4cc453d56eeac887e8795eb02c7a10c": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "8b29556327a5859a354febcf9de8a5230161bd315eb891418ddb9f8051dae093": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "2d89c5114d590b61540300f8d33451c46ca487ae122582f80b345f4ba7b2cd02": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "062c7464e6c698a8576a78d26afb0b242e11626fd8280f234277f7c508f5948a": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "7f0f0f05a6c41540ef06a802fe5cc8d5f2403d121892936043128d4955222281": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "11769a084dfd2b57516a260a07d49b472ed1e1d0cac92abb14755b867c2cca08": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "4e117c8f87bad2fec30e82115d0e1a2abf3263b41ae01fcf68175c71af69f8cf": {
+            "value": 80,
+            "name": "Violet Arc"
+          }
+        }
+      }
+    },
+    "BS-027|87e8d39e7ccad6f67282ee0cda7748a5a27816716e91cfb9bb44b51906880922": {
+      "code": "BS-027",
+      "revision": "87e8d39e7ccad6f67282ee0cda7748a5a27816716e91cfb9bb44b51906880922",
+      "facts": {
+        "summonCost": {
+          "6954ea3083bd37352508554f6431b96a02fbb8e87ca6c4d61e8015c358247fd4": {
+            "value": 1
+          },
+          "00c1b50c07476a1a370c86665776ff2aec41e9184d20e5e6283ca7a85f89ebb6": {
+            "value": 1
+          },
+          "d0bab1f6bcde345267269089ea9667e514513b6eb0416c2bbe6a850d6a6f5549": {
+            "value": 1
+          },
+          "5a832fdc2c3e44d3fab8537fa5998536944fe62f0ed7b9f9f47933376aa51b32": {
+            "value": 1
+          },
+          "1a2071cc470acf4b5980186a832d3bc13e1c3d9bd38d062e167a7578a5f6a335": {
+            "value": 1
+          },
+          "2e25c9aafea7ed7de238ae160a98eeeb8c8942dbc6165487cf98cddd916529b4": {
+            "value": 1
+          },
+          "345e68faa3b0eb2035abdf1d61bbb5b016349156176f54ca12ff4afac7b90cce": {
+            "value": 1
+          },
+          "606637ec2c5ed833975762218a06134548dfd8f252036a91021c3ed2ea2c4fa4": {
+            "value": 1
+          },
+          "b0699146fe87d2878f57c0841c6a7b803e60437dfd93c742980974112b79aa91": {
+            "value": 1
+          },
+          "bf9dd8948e3d66198c089b61ea1bfe3a604cb3a33bde7cb77570d353f4052881": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "823b36f2560b6287900de3e942c57cc7f41d82fb1e64653f20a97ae09d7050ca": {
             "value": 80
           },
-          "9fbf82711abf54e49f95569a4c199ba98867bd786982018e6050e74b52c5112e": {
+          "23b658d27f602697a452e6deb473b915bb6188f76773f474c7c26d4371bc9dc6": {
             "value": 80
           },
-          "021d0b4ae0bf83455e4a918a05fa88b0773cd80585ab096943d166e857dd718e": {
+          "1abc87f877efa607c774342bc10dff2bee5009c8ad19f0e0b6ca61374e9cd728": {
             "value": 80
           },
-          "5194e0944ab6c6b1952d4cadc7b4414d057a656164d52f856c612ab51a7ee275": {
+          "398b730a10e87fd0c11353f1980180ce55816d7e96a260f2fa57369dfc12f0d9": {
+            "value": 80
+          },
+          "2d27b0ba211bd3d3652d607a91b300d65f321e99799cd61b325016634790d0e3": {
+            "value": 80
+          },
+          "2b5910aa08deb6c768a629d7ee02140e91ea4f8336b36254741a89c03cd5166a": {
+            "value": 80
+          },
+          "b4f5674da27c23a022ed91b396b025e65b96234b245f4b7818f61b044a0f9266": {
+            "value": 80
+          },
+          "97418e062bc7ca205fbb3e35c19265a682adea3f00e1e59099a68ff4ef78e19e": {
+            "value": 80
+          },
+          "e38e1c3acdab6316ce294459c4a1b799cdb7d23e9afa5caec5572b75347727e3": {
+            "value": 80
+          },
+          "ed9c26e873f1f68a873d710ec8d452830a8ed4ba7ad9d803ff40fd2234960f2d": {
             "value": 80
           }
         },
         "chargeValue": {
-          "800d23d81b14f520c9892ac2de871722f9c2920da9c905993e8aeedc9a70d7e1": {
+          "bb145c669725c624b8cc28dff7a9728bed05b7a6aa7346ea2f07c70d8486e456": {
             "value": 1
           },
-          "cf78e1e7ea1feb939cd8d70ea8f25c9ee2452d5567fe46baaab17fff5cee2c81": {
-            "value": 1
-          },
-          "3943d2804830a7d109373efd40c52c86f604e2ad4baf538ad61cb9afd27c7efa": {
+          "33635b4f76589b0eacd2f262b3e479263df8992f5093b36f0a0df2405b47daad": {
             "value": 1
           }
         },
         "skill:0": {
-          "8fea03e644dea6536f332fed6614177952ccb8d33382da4dffb1db7818d2cdda": {
+          "12ef6b15ad2f13cc9accce9eb0ca1047d5054e4ecf69b2de179a5258b9573fe1": {
+            "value": 50,
+            "name": "Flower Toss"
+          },
+          "c055f0df79aa0197f69d8234f87216d343155f4dce9dadc9d4dc8bad2ee867cb": {
+            "value": 50,
+            "name": "Flower Toss"
+          },
+          "cd4710992ca49ced61738c25a7b7e84ecae651c94d6856b5040118f37d8ee2d3": {
+            "value": 50,
+            "name": "Flower Toss"
+          },
+          "2b99be008a8c5aa60795dc24b6ce46765da088fc5b83b750185556ff69c014a2": {
             "value": 50,
             "name": "Flower Toss"
           }
@@ -1210,90 +2275,297 @@
       "revision": "c8d4a116ad60274d3dcf15017263c8d5fc673c31d7ce4780344b5e22234c55f8",
       "facts": {
         "summonCost": {
-          "cbcfced1d559ac5cc8dd126b94c430c3fafdada32d8fb11b8c9b8cf99961bc3f": {
+          "33120d3dc19c7604a36e3882eb4c8db6ac613b5120208788a2f9634fbfd5d538": {
             "value": 1
           },
-          "0565f10a5eae5f78c5ff3d83ec371b11b85b06338f7f6dc84d09b36041a0f692": {
+          "86fd84300c14f32ddf8a6aab902155262107f2d4ad575ba138719d9037885623": {
             "value": 1
           },
-          "bf30d752d9a6af8cb059abbd6a7e46c90228e8499b40884ca8f6f87f5e136819": {
+          "79494dea9ce1767c2a3081698e5cd6a1506a3767b204176121e572760f9d7788": {
             "value": 1
           },
-          "d585ac0fc8412ac3e02ef493bf9931dd095c94913e686189ae51d985b3fee0d6": {
+          "a2fdd9c513af8c65e5ea3412b0ee85baec0a6c165be23614860eca0cdeb0d312": {
             "value": 1
           },
-          "0c7fc89e4084ece753c0623c795d3cab1e269cb2843a47fb46dbc4fcd532d8e0": {
+          "f57bc96c152046c36f4d24107dc5d4ff600f8569573ac0b96bbe559dc9a0a8bb": {
             "value": 1
           },
-          "59be03b2ca870f14ddbea6fdefaf616a438fe6c109ad9e52a2904663d25ba627": {
+          "bc0900e36fb5edcbc11cf276506d9efa9d26d233df04c10611f80c6b90110bd8": {
             "value": 1
           },
-          "54556425b6aa92c4c2b1d6820f729cb973804de568b6ab856adadd536cdf9e8d": {
+          "34c97cd16b284cea04564a8b23370bdaaa6acd959d453a6fd38a0f1f3c7e87e1": {
             "value": 1
           },
-          "a3b48d2e88ecfedfdb68a8b5abfbadab6785f35fe86104076000605f7d176628": {
+          "4893b94d88f749f822544f922c43702d61e97106c80fbc4f7eecce422b7440cf": {
             "value": 1
           },
-          "81ef42c9a1058295f7e7babb6ce65afdd712ae07b67552f5938d823eb2977631": {
+          "a94ac742950248b1c2dd20a883f3c752e736e5db3ea581003aef9ffb7ecc2801": {
             "value": 1
           },
-          "9bf71db6270e7d12698e2baaa909ca7cd72a61b64af86a73297b67315f72f485": {
+          "5098f9bee24e1a707beb7e0140441d73e6ea6ef815e49b3c7534c3c260ebc99f": {
             "value": 1
           },
-          "27051ffbf8373222650e841326139e84a4904b982bdff4ab9c35d45b0521bedb": {
+          "cde31847212b960fffd9f1a998086fd374a932bb72b9d0a1d765497fdbdc5996": {
             "value": 1
           },
-          "65baf98366a5eec49a815ff9b31feb01305f2931a433bb89a34fe48ac8fb4567": {
+          "cd29ac825febded95732361696954df7bdc7900e8ea585ffdb96f401bb010750": {
             "value": 1
           },
-          "cfad88b50da4d2cdd721a9128f4626b2825183901e9145931860833f22e694f1": {
-            "value": 1
-          },
-          "e94ddd297df67f76a249fdf233bacd7107d32bcf9f70985a494ca8bfd7c547eb": {
+          "1c7e1b6385a6ac15b29d2d49d3e99946718d61c144b6fef9593432c0db9eb5f7": {
             "value": 1
           }
         },
         "maxHp": {
-          "2c4bd68f566c44ae1b50258058d81d4b14b590f55d1b853f62e909ee8a39e1b4": {
+          "5765e645efb62c34ee6f92b1aeb9529d87247cafa508c9ebf383b3d7d597a68e": {
             "value": 80
           },
-          "5992d656982de2e1ea55b939ed15b7591b0e1138abdd8b305c529709599c6d29": {
+          "e50c46de7e7ad847dd8d6d80afd8c1c49d319a410e6cf2b3f964fff8891bd75b": {
             "value": 80
           },
-          "49bc52e494673db757465e0dc2884e29a4d1984eb3e6d554acdf1b00d77d3323": {
+          "3c12a3b67fb7fbc8d2b54cb97ead0abd5f3f0c9b7b8e44522a3c83e3b084dcb7": {
             "value": 80
           },
-          "a2c2666db94a53f6df815ffdea51e9945e38644d22891c1b325e7183018de3a8": {
+          "77727df225f4a314e0cfbffce112e97d4c3d4c558fdea50d01122989388b9a7b": {
             "value": 80
           },
-          "3a4e15f48042f6b0ae423141c3c05016635ccac1b41c185c146a00741a82da9d": {
+          "f8dd16a015a003f450d65a670b2fe423bca567f7347e007c36e253c4474c76fe": {
             "value": 80
           },
-          "cae953e9bf170f49a9e686a94ae340d6f98adf087d6552f84012e0912fbd12bd": {
+          "ff513d51e3305db1645c671d763606bf38d83b892854ca93492c0bc3f0a8f042": {
             "value": 80
           },
-          "f0287f025cbee05597bca1d7140c5bddf10ecb3e6f2cf203e7b139395077e89e": {
+          "fd0b6bcea6d33d015351033b33e079f593bb993d73b2c633d4a28227f415aeaf": {
             "value": 80
           },
-          "975be7ba27080134f725fbd5ab250ae3d6ed8f3027d52a7641ff24effa4bf813": {
+          "9d35469f6f02d3f2eb86ef3a930ec068635e212a8470f9dd72beadd7d76291c2": {
             "value": 80
           },
-          "d1777e7e6eec8da1710d369bac8399d2f8a840ed6c5cc8071f26df580619d0a0": {
+          "bf158764d7a536ca62d280be6fd6986729378cf75078920b190e744baf572dab": {
             "value": 80
           },
-          "5e907851244253435dda53ddd3ae484fe7607dcd4e6c5e932e35f36b4384b97e": {
+          "87af5fa8b655f3b5932b6b2752c20ecd7c2155edb98b5b1e02cb4f52a4c6fa0a": {
             "value": 80
           },
-          "8550ba55a43bc854f0745b77ce83897b8cfa924863fe31ff38fe8544e5ca697d": {
+          "43376ccb5239cecf4f5fd1593341309158f2e5282640f36abb4206ccf7027530": {
             "value": 80
           },
-          "eec7910b226d96ae96310fb2e8387dcb07325bc5ce4cf30c95db1d04ffae5a38": {
+          "1812e55255af2b217dead3786e65b47b07691219afb0c92914028a7182d485af": {
+            "value": 80
+          },
+          "a0a02356b8d1127631b2b88dc7989b87a31b487313f45bd47f7ff83e4951a435": {
+            "value": 80
+          },
+          "3252e9f7c59d3fa9544ea81cd0d649a0fe240d9b857a9a6a61ac3d59944d870c": {
             "value": 80
           }
         },
         "chargeValue": {
-          "0ee27492b9060b4f6b46726b1fa3cf4d8155425728a2e3ccb258d68de7996d15": {
+          "0375223cd35263a0150f701dc8e8268b7dcd88c064325f10bb4e8d82082e350c": {
             "value": 1
+          },
+          "40604039b99e534ed5ad254924d432ee5c888cb249f1ed0e36e72e1fe5dcf805": {
+            "value": 1
+          }
+        },
+        "skill:0": {
+          "71c8bf35430ae803db38e1d91d003b9e4e3c3734619daf8bcada3c3467a3e0f6": {
+            "value": 50,
+            "name": "Blossom Roll"
+          },
+          "251a73e71662940764bf00cacabe7c9995b328beb5b9f25037ada026c9b7b401": {
+            "value": 50,
+            "name": "Blossom Roll"
+          },
+          "f6d089dcba66c39cb315ef73807ee0956fa352b8b638c77923791b74ab3b3db9": {
+            "value": 50,
+            "name": "Blossom Roll"
+          },
+          "3c52d7d4e2ceb2df9ad4188e9d016dd3faee01e2606acb4cb1cbcdb71b96cbb2": {
+            "value": 50,
+            "name": "Blossom Roll"
+          }
+        }
+      }
+    },
+    "BS-035|4cd760dd5dcab6106bc893a69a64edfc17e9067922ac2afa72b28b3da32e9105": {
+      "code": "BS-035",
+      "revision": "4cd760dd5dcab6106bc893a69a64edfc17e9067922ac2afa72b28b3da32e9105",
+      "facts": {
+        "summonCost": {
+          "47aaf88c6ed58b5ce3fa18652817542d774d413ed53e3d14b19406db364ee9a4": {
+            "value": 1
+          },
+          "21aa42624785bf3a38fcba040ef4622b590a5c39c11eda2a00f10457ceaccc04": {
+            "value": 1
+          },
+          "33c2fa58e99a207655edbcab11980f4daf218f5bb08f3ef57a76ee0bd7096522": {
+            "value": 1
+          },
+          "3febd172e0b9aaa17772797042c0d5a2ff57cc4792d3e280ce487e7f56b4e1a6": {
+            "value": 1
+          },
+          "d4a5c8ac7b43f24356509a54b1b10139f7e91e73b6799d5e06ffb03791fe4d75": {
+            "value": 1
+          },
+          "ecd6aad0f1d9dafbe265f428b78d118d2b20f5762fd9db4d07344f44387ac1d3": {
+            "value": 1
+          },
+          "698b8240389c465d9d1860084bc68a638ea6fe39c8f48b01df7bef29e1c36972": {
+            "value": 1
+          },
+          "d54d5ce0b98db06cc882dbaf4209f81051b5a75c9ba424498bb595e198cb4016": {
+            "value": 1
+          },
+          "2f2bdc50fe68704e583c8ce04245d38b02c1db2ae176346066265394e2640fdd": {
+            "value": 1
+          },
+          "94ff40271a9382fd0b8366f7d2d22157da9fd4ecf8edde8d4be8398013860e71": {
+            "value": 1
+          }
+        },
+        "maxHp": {
+          "b8a6cdf4f70344ed6bff2ba711486e395143f77cd8cef62d46104412004d56fa": {
+            "value": 80
+          },
+          "027bf2d598ff52143c0769c2454ea88fdd5d2874eae802b4e6d1b6767bd5d84a": {
+            "value": 80
+          },
+          "41b78a3f4f4411feae6eaa6a54599182495ca5f0d11aa8beaa45f7b3dd8bc9e8": {
+            "value": 80
+          },
+          "24d4f5d778b90d4a4c3df2cfb9995ac6ff7418589a886cc07fa0eac18c09c470": {
+            "value": 80
+          },
+          "ff2d1c26881eb77d0697ae3d700004b7312ff8d2579507a4d2aa59673e7c6862": {
+            "value": 80
+          },
+          "5bcc3f7a38ed3af254ff52734be7b139eb9b0c89e2475559cc06c09dd2b734d4": {
+            "value": 80
+          },
+          "61a23734dfe92e4b3de502c2b1ff68753076c828d01f16449a8f5741780647da": {
+            "value": 80
+          },
+          "7a57096ffdd765e1afe8847ae803a600778bc38e3df738f9b5e31ac45000aaa9": {
+            "value": 80
+          },
+          "1001efb4dff1566fe90654f5579153f1c74f6f818961a1b88dcc5c6c2ad1937a": {
+            "value": 80
+          }
+        },
+        "chargeValue": {
+          "60a0d09df635f6b9b39feae86603cf927a97840a76abc9b0fa8f887bf007eb37": {
+            "value": 1
+          }
+        },
+        "skill:0": {
+          "b124a165c1c41d78db6d61c98b8e8c43106faad0fe26aac3f2144d338c8369c4": {
+            "value": 50,
+            "name": "Flower Toss"
+          },
+          "7aa9edafef9811333b0fe3f22afd4fd167e5f0151ddca227e7d44b14e433491e": {
+            "value": 50,
+            "name": "Flower Toss"
+          },
+          "b8a94fd28ea573cca59f3cd881d1dc038caf004b82baf4b5414fd618e23abd49": {
+            "value": 50,
+            "name": "Flower Toss"
+          }
+        }
+      }
+    },
+    "KGR-062|2963e5585f553a586d7e32427fb14fbd8d9882238c85090ac7d7c4e1255c4143": {
+      "code": "KGR-062",
+      "revision": "2963e5585f553a586d7e32427fb14fbd8d9882238c85090ac7d7c4e1255c4143",
+      "facts": {
+        "summonCost": {
+          "b6568c656f1b5dbc84de7d3131458f25ce2717876415b708f29f54fddf043f2f": {
+            "value": 2
+          },
+          "b3b892f333ded55576f8e8cb404f63ec7406618beaa6e13a41a5057a54c33278": {
+            "value": 2
+          },
+          "04fb0f391eec8b997a1af9946ab9a798d8149146f34e6afbfa9f4b40cb9de3f2": {
+            "value": 2
+          },
+          "9f92c975b4c94c33df641b8c75363111dd2a63901757fecb417cdc75ae4defce": {
+            "value": 2
+          },
+          "51b6e1e9ae57144a0d21f5c77b47b33f5a1ab14981b548071386b75bbd0bcf51": {
+            "value": 2
+          },
+          "aa3da329e149b0e4872eea0c1e87887085ef6c2352eda0431e9642a4120e73ad": {
+            "value": 2
+          },
+          "3512f915b781b0cae6312ccc20224229481015b87e1f2f064714e22988e2f41b": {
+            "value": 2
+          },
+          "0c915a4b2e74cf07ad970ede3430bc1279624f84278041e80c4c212f2883c110": {
+            "value": 2
+          },
+          "d13bade0596d86a359253f53c4b0708ab336e8435d3037de17a4cb5bc40aa4bf": {
+            "value": 2
+          }
+        },
+        "skill:0": {
+          "3fba41e682d0eec63799a4955777cdee30a8726153b317b6793646a2f3fe0936": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "08df4370efcc76ce5884c921530ee473487ec5a2a32b47d0a72442e72ecafd45": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "6727849f2b5d707e5139c2a6cbbf8f9b044b7dd031fafb888cfea1d5f37fe511": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "9ff168c10f4f61a5596a6555df6ee4dfcfd74f1efbc641d4262ff87a8b531a63": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "58300538e007f811b2cb780731f6a99010ce0f45e2055b289ab916799bb00e72": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "529d9aac20e9ebe83937c8245d3eb58e6fb69ceeeddac57553af3e411dc7137a": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "4c195f2b7337b352dff01ff87f3c8871755d7b8a53db6e01fccb75eccd9dc182": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "624b5465faa5609840851f358abb598f06aaf92661cd165b6e98e9b02e506fd2": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "3f693f1553dd509e2b4a74cc13f15967ddcc74672eeca75be43523020710168c": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "39c43112133f468f5a66cc5891917ed953ebd122dddaa34c4c61c040194b97b0": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "a26e48fa6ace123a64cd2e118133b2923c7f7442cc989802b6a6e519a5a8b180": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "7fb2799eb9d85b86c13eaf245d7b26cc3c9f76dc1b4d6559529ab68794f138c9": {
+            "value": 80,
+            "name": "Violet Arc"
+          },
+          "a0a007a78148b8a3e19cf3000f38c2f976b792c2f474bcd21b411632f061a099": {
+            "value": 80,
+            "name": "Violet Arc"
+          }
+        },
+        "maxHp": {
+          "d70de67dbd691b2a8b49faa93e2bb4ec4da1443b321e72657f504ab12a0896a9": {
+            "value": 90
+          },
+          "fa15449f946c10bc7bcce64f45920fc19d0da009ead7f3a4e87a0fac5882028d": {
+            "value": 90
           }
         }
       }
@@ -1303,487 +2575,22 @@
       "revision": "9966faee64cbc2f6dd17becaca446fad40200b20fd806c2b82dd4e04cd2f4817",
       "facts": {
         "chargeValue": {
-          "0ec2e0fa44e5a829c45d1ff43c8db8b11219a2eb7e3fdb07c2ffba4b976390af": {
+          "799eaa054c51569e341e5d7826fd393aa51544597c0d2dd5b66ce47c3a5047a7": {
             "value": 1
           },
-          "7a243e40eb69c33b796a479e4cc0e499046739778a9b3888c9a7879fa25843d4": {
+          "59e73ded35e4293819c7208113af862d1e037005352bf4296b8f0858bfdb34d4": {
             "value": 1
           },
-          "02bba4064c8ff87fdf323e7e75365a93c6a245fd5487e7a9101534eb73c32c08": {
+          "c148ff5d0841c02ae180c4087891170c52e0e4192364819cf831dd49b732fc8d": {
             "value": 1
           },
-          "26c659059e3a7bc6a378baa3155577bc8fc47177657feabc8540a9d1f616dcce": {
+          "2a6eee309bea00773bcf4c471c2b56c8d8b848174b108de71e0691c826774d0c": {
             "value": 1
           },
-          "079e7a70f87019c9ca63d5423c1e82169643f9b0a6c093ada0d3d1248aacae5f": {
+          "9431d594f687e07f4752aeb22363aafee7a6148b9e6d9847a44fd91515e86695": {
             "value": 1
           },
-          "e0374099ca9ff1eaba81f59fc1cec0619eee40598c67a434afcace2a89e6278b": {
-            "value": 1
-          },
-          "e22988a6b326b580726c60fc0ec729a2eb5866e8416f609e24351f408a5cff92": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "BS-040|6df087e9b94156819fd229b7a7ddb563beb48a9000cd3e4faca37fb6b4d0fe0c": {
-      "code": "BS-040",
-      "revision": "6df087e9b94156819fd229b7a7ddb563beb48a9000cd3e4faca37fb6b4d0fe0c",
-      "facts": {
-        "chargeValue": {
-          "0bf48e2cf43be14537f8a2aad57be4e5ed2055a9ced04bbaa534c815a9e9893e": {
-            "value": 1
-          },
-          "9cd9076f9ce006f74361f668ea762f3fa0557c6a34ae2eba43ed720bb28d73c9": {
-            "value": 1
-          },
-          "9dedfe7c719bcf02c65501b829c566f19631fdfe503d622ceb775914db5ce85b": {
-            "value": 1
-          },
-          "a1b0c05052374d9b3746b027ea9c5178ff181d515585e38ec7b2b2a0d954fc6c": {
-            "value": 1
-          },
-          "76638602ddd23567f405fd98724019c6b07ef39b6a7d4abf5fe79d32915924a9": {
-            "value": 1
-          },
-          "bf0e741b14b9cbd6c703efc39d97f32ebe20dc08e947a092325303c4c1f07628": {
-            "value": 1
-          }
-        },
-        "summonCost": {
-          "50524af71bfd3e68bcd388ef6b94cf012f12e1cf2cc2ad8867e8e56fa8270fa3": {
-            "value": 3
-          }
-        },
-        "skill:0": {
-          "91ebf41d27aed927804a3081dc48cbe7859b7404ab26ed2c7b238730c281b63a": {
-            "value": 80,
-            "name": "Sunny Zoomies"
-          }
-        }
-      }
-    },
-    "BS-047|838d7066aae05436ca88b1f922ee9c0c8457b5e2166448e1e7479ffaa2d6076a": {
-      "code": "BS-047",
-      "revision": "838d7066aae05436ca88b1f922ee9c0c8457b5e2166448e1e7479ffaa2d6076a",
-      "facts": {
-        "chargeValue": {
-          "036c6e6e3d8b23d063d3e3cc39848558d6d0be1ccbe659fd072ee1eff8e4f140": {
-            "value": 2
-          },
-          "df2032de6692c0ae8742aca2c2aedd13dee426f0f3f1fe6a037ebfd9833643e3": {
-            "value": 2
-          },
-          "442cf35121f3adfc8467af29be7e2f22f83f25ed5336b81b7c1e3256be136a75": {
-            "value": 2
-          },
-          "3c2aa8b091eb2e80e232cdf4fad27c92e1df39b32d2d876d20f7973c3cc61ea8": {
-            "value": 2
-          },
-          "bb7013d2fd9a588fe601d8ec04ff10f18cd26db546538522f6e654f9acbc539c": {
-            "value": 2
-          }
-        },
-        "summonCost": {
-          "d42af579cb26cb0fc159189a20a6f414e75a8122325a84d17f2b66947ed99d6d": {
-            "value": 5
-          }
-        },
-        "skill:0": {
-          "3b77180f4242c54284bf8fd27914b8786ad6605495c738cfac246fbeb72f47f9": {
-            "value": 100,
-            "name": "Flower Toss"
-          }
-        }
-      }
-    },
-    "BS-027|87e8d39e7ccad6f67282ee0cda7748a5a27816716e91cfb9bb44b51906880922": {
-      "code": "BS-027",
-      "revision": "87e8d39e7ccad6f67282ee0cda7748a5a27816716e91cfb9bb44b51906880922",
-      "facts": {
-        "summonCost": {
-          "ef3249bbe1b1cfbf707402c3c2f5a49e343ea74e50cc538f57335f1bbd00d463": {
-            "value": 1
-          },
-          "18291e16584d3a59d573377a9b0a68493751dd4515f10bd05fd44647857a83ec": {
-            "value": 1
-          },
-          "2cfc80726d187867af5947d4a2388eb6688db931e85896a77ecf95e030239d22": {
-            "value": 1
-          },
-          "378c35c75df4f0cb5eeb9827fe8c7210a020d1a6be9eb256695a83c8c1243fce": {
-            "value": 1
-          },
-          "57b0dae3532576d4f20bb94a4a26cf24f9612da8b22add7e2210fa2aa2f32c4a": {
-            "value": 1
-          },
-          "297e9dcea69a1bcaf60f5bfd08388c2563d91ae49f1b6ca4ab12ed0eff56c4b9": {
-            "value": 1
-          },
-          "6cef5beda432355bad94ffd86b51c2cae7d2d73260918cfba8531332c6f5bab3": {
-            "value": 1
-          },
-          "6a514362e2440645b0e5495b701c1fe5b3e1e7a1e660507a04cded61a44abd0e": {
-            "value": 1
-          },
-          "7cebaecf1506c0f9b334571c1e3bc0c235089731f5f7e3e93e7e7fce0a135f70": {
-            "value": 1
-          },
-          "554e6c5ba05bb867862fa2ed0e992dedd90efc97f133c2047af6d3719cd7f511": {
-            "value": 1
-          },
-          "ecb5987f32c3e453c890d4e979ce278f8840b73c27adea40e5265f1d7c47a621": {
-            "value": 1
-          },
-          "341e2360f977b3d53b9877bd9858f27a99736d7138a9982e2602bd12f6aee58f": {
-            "value": 1
-          },
-          "a2cf9ae7dbf2db6c61a565f3a142f4ef222cbac23def6c51455c68102833cc91": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "d742875725dcfd9b1237402b785a41ce4c7fa2a96bae38bafe528ecca3d58a84": {
-            "value": 80
-          },
-          "95c31513e019ddf3f65140935018e1274af0fa0c969039644f3055f7bf88586e": {
-            "value": 80
-          },
-          "714a5f6d70708cb0679fb706224ac6242b66b3954336d7eaecfd7e1f0b5cf18e": {
-            "value": 80
-          },
-          "70c73f52fdc5cc982e0c84a448ff774c40f6d1bcbd865d0320100058b92bbf5e": {
-            "value": 80
-          },
-          "fbc8e79cfdaa4297878b5d670032f091a9699b3f91186fa18995a3a38f1de5c6": {
-            "value": 80
-          },
-          "e6c3e05522606da5ac6d7f4e6bb9cc48614dd799b6f25f42de9b78455507c2eb": {
-            "value": 80
-          },
-          "0a102b005e64a27b803fc5d0ad324d74eef1d551f2a9c458f3124052d96751cb": {
-            "value": 80
-          },
-          "afebfa9f7febc84b31f293fe858c3653c20dcb31f1033af02758c414b8ae8a94": {
-            "value": 80
-          },
-          "b8b27807d11ac2d28e4130e211980558a2444ff3c202bfbdc0cea8e7d8e42ebe": {
-            "value": 80
-          },
-          "b940096bc19223ff77e7e71d56f994f63234afa4f66b60fa791ee832fe733a66": {
-            "value": 80
-          },
-          "9dd348d82e023e0daf125b60978dcd255928360cd791d1e9a417ab4ed81aca8f": {
-            "value": 80
-          },
-          "90964b65e2f6bc3406afbc840275a3a6e55e89fbeedd6d7a5b169a9f9bcd14ee": {
-            "value": 80
-          }
-        },
-        "skill:0": {
-          "31e48bb879c3ec9e7218876db5bc19b9c851e28c62285500cea6eee6f8d28b7f": {
-            "value": 50,
-            "name": "Flower Toss"
-          },
-          "8427b64ef72db1b68ee3d9dfa9b25f16ba911a594efe24f528d89dd51c3b8411": {
-            "value": 50,
-            "name": "Flower Toss"
-          },
-          "32ada3478c16fe5f3727540a2d339a49fa73e0d45cd200f57dba1e552d3d4374": {
-            "value": 50,
-            "name": "Flower Toss"
-          }
-        }
-      }
-    },
-    "KGR-066|8b1ec6add15ba2533fa433c4797ffc768320b117d6c37cc5963929d8606a7ef0": {
-      "code": "KGR-066",
-      "revision": "8b1ec6add15ba2533fa433c4797ffc768320b117d6c37cc5963929d8606a7ef0",
-      "facts": {
-        "summonCost": {
-          "47ac580557737cf399a01b72fb78572dea35f20adff8f34379deed6e5de96a6d": {
-            "value": 3
-          },
-          "77a7562990959ac28d275f38071091bd8392bf28eeafe31790414b49d1d09adc": {
-            "value": 3
-          },
-          "fd5d9e4f66ea1a8c9cc511a11dbab36d97f24e69e5c721a2b74cbc6f28537549": {
-            "value": 3
-          }
-        },
-        "skill:0": {
-          "043611a32e8a83f2a619b9cced93ba0f642e3489dd83c9e367b48a3915696133": {
-            "value": 90,
-            "name": "Thunder Slash"
-          },
-          "4eec3199570a532b35d680887a10408f560c83aa8fc0d7a31da677ebe6abfa69": {
-            "value": 90,
-            "name": "Thunder Slash"
-          },
-          "cf3e9e47c6f81839c39663d8d080df3c055152d79dfcfcd8a6446298b5409f33": {
-            "value": 90,
-            "name": "Thunder Slash"
-          },
-          "be876ac7828d86a2d5a1ea66c304b9caed01d811ca7cc082f4f499cf23239b68": {
-            "value": 90,
-            "name": "Thunder Slash"
-          }
-        },
-        "chargeValue": {
-          "214722876e1616e888007f221f2414fa04d4676d3a81f7ef223f73a6fa420029": {
-            "value": 1
-          },
-          "c4f6743775c0c3b556f2655ebf85796c9027e4126ba99d3da7f5622a2a5d11de": {
-            "value": 1
-          },
-          "2a5090e3d94a1e66f2da3acde40891b5a607fbc4942e695586be13f9458c210d": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "BS-028|54ce0ec8b89279aa5450989e26d8eb8ac8d56c5b1a1a51adb8b86eb8dd69263d": {
-      "code": "BS-028",
-      "revision": "54ce0ec8b89279aa5450989e26d8eb8ac8d56c5b1a1a51adb8b86eb8dd69263d",
-      "facts": {
-        "chargeValue": {
-          "bc670c37181cfe3a3c8d676a20715869cc6843bdf0964adc77a6f382b4c74da4": {
-            "value": 1
-          },
-          "f61ee7aece1fbef3db95c1bad3832b09685ce9464443fa809f4cb92da7994a64": {
-            "value": 1
-          },
-          "dfb3fe8dc8f1c9fea04ccb2982b71a0924625afaee9fc65c0f2b92f5308cb4f7": {
-            "value": 1
-          },
-          "d0f2e5abf510818bece00fc27c904996d9ad52be777fc4a4a907ca9c1e84e27d": {
-            "value": 1
-          }
-        },
-        "summonCost": {
-          "935a822fac4a0a1cf1e2d4317b4f49b84930275fec8ae6e8df350ec1fdd4c512": {
-            "value": 1
-          },
-          "299bca32906d1beb7a73d480a075fc489e913176ad95e8ee272f32426507525a": {
-            "value": 1
-          },
-          "12a978f5ac2e9a0b0dd00a99c251271d12e6b2b7b7fe02fb75b4ac2707508c36": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "c00691dc2e61a23f709ef2a7655e94dbceb2c0bc04e6f6b96dcdf4520942b1c3": {
-            "value": 90
-          }
-        }
-      }
-    },
-    "BS-046|e6ca6c9ce91fd90f7009d58b383fb86d5e1b7c292c6f22f80117b40c35eabd65": {
-      "code": "BS-046",
-      "revision": "e6ca6c9ce91fd90f7009d58b383fb86d5e1b7c292c6f22f80117b40c35eabd65",
-      "facts": {
-        "summonCost": {
-          "912918cb481dad25784f24328991c5f3b9f4ef863fe9ceb9030b7abc5fdd6e44": {
-            "value": 4
-          }
-        },
-        "skill:0": {
-          "6186f28c575de7a393d5cb17640e67b35ff4c35e5b8a68ee149d4f6b133ad39f": {
-            "value": 90,
-            "name": "Cozy Nap"
-          }
-        },
-        "chargeValue": {
-          "facf61ab57635d9794668dd03712b6bd7e034f4e8380d0da60b96c6b3da6d44c": {
-            "value": 1
-          },
-          "c3e6eebe0411cbd85ec567e042988c217cc3463fa344088a91e77252911be111": {
-            "value": 1
-          },
-          "ff30da2aad4d57b8f729b0a98ef68f7f09cdb47474067ae336a5712ac4bfb413": {
-            "value": 1
-          },
-          "a75db0850eac18cee625f27415ddad1ae761e196dd59c285588cc3d01c48b380": {
-            "value": 1
-          },
-          "e2d786410044b4dcef49cb7a94a979629d6fb2c12de442fae97592370da2edeb": {
-            "value": 1
-          },
-          "a0d33aa0bf5bac7eeca75ba642980476debdc5ba9fe17ab5d3e1f5c1bffb5ab7": {
-            "value": 1
-          },
-          "a78d3186528f701f399e538deefb8a5b10978d48ffe076f5bd7a442c9f8d6b5b": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-057|f8ba07cf4749ebc026427b034927f8048419b42a344f94a5c9c77f75f878ab7c": {
-      "code": "OSH-057",
-      "revision": "f8ba07cf4749ebc026427b034927f8048419b42a344f94a5c9c77f75f878ab7c",
-      "facts": {
-        "chargeValue": {
-          "031d88356a43afdf91c23d0622fb7420225c6d70b14e0cfbbfd335d90ccca546": {
-            "value": 1
-          },
-          "0be7f2a00522a11f43346bd8c234f1df23256d428a40348f02fea41ce08e6803": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-001|1a25160058342af72d089d531d65d568bf78a2d4c4a065070a8b37fbc8dc6833": {
-      "code": "OSH-001",
-      "revision": "1a25160058342af72d089d531d65d568bf78a2d4c4a065070a8b37fbc8dc6833",
-      "facts": {
-        "summonCost": {
-          "6b89b642d9381ac8853d3de45e5dd415fd353a81314fb4024cd0c12abcb0dfdb": {
-            "value": 1
-          }
-        },
-        "skill:0": {
-          "4c4f8f26c9a48db8b7a13d02895cb108ba0f0b410431f6f37770700a50d734f4": {
-            "value": 30,
-            "name": "Jelly Bounce"
-          }
-        },
-        "maxHp": {
-          "9b194de7d218ca2ae6dde757e47a28771fb771dbafd201a3b8eda62f759c8f27": {
-            "value": 90
-          }
-        }
-      }
-    },
-    "OSH-066|37844f5124069651e17c777d21d01676d0ba44f2e6cbf7871e7ff4a8ff2e7a42": {
-      "code": "OSH-066",
-      "revision": "37844f5124069651e17c777d21d01676d0ba44f2e6cbf7871e7ff4a8ff2e7a42",
-      "facts": {
-        "chargeValue": {
-          "164ee9bc55a254ad07b080f0909a0c0837ffdb7425ed0e3323557141c5b28ce4": {
-            "value": 1
-          },
-          "1972e62cc4e35b9c4a1b1cb9c3993c06ac691c3853b53cc57f3813ffb3020cee": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-056|4603c32d4731f7d782bd7247f96feb681354aa54ec41e45918bc59f466cbc9ae": {
-      "code": "OSH-056",
-      "revision": "4603c32d4731f7d782bd7247f96feb681354aa54ec41e45918bc59f466cbc9ae",
-      "facts": {
-        "summonCost": {
-          "e1d38bf865a98d8725d59c568a8ba1cf6b31398ad4e1b1d01479d7de5f8f4053": {
-            "value": 2
-          }
-        },
-        "maxHp": {
-          "a26d8501dcc7402550b1b9a864e96ab1e6bfb033cca079e81ac5a3f7c073d102": {
-            "value": 90
-          }
-        }
-      }
-    },
-    "KGR-024|1e125415c2d21248a9cb03b620f195a7fc3be2e308fcb2ac43d54b7642fb8b34": {
-      "code": "KGR-024",
-      "revision": "1e125415c2d21248a9cb03b620f195a7fc3be2e308fcb2ac43d54b7642fb8b34",
-      "facts": {
-        "summonCost": {
-          "beeabc02887ac2ae47284fa5bf3d6c4f33c563bfcd43c6fb2481026758657fd4": {
-            "value": 1
-          },
-          "e8de21c39071adfcf0ea6787ceb93478a0a445f3bf16818e6295d5d5a5e8b0f1": {
-            "value": 1
-          },
-          "e8e962740a72e431be2df9262d33fd6e40bab5d033b364a7cc5b1c8475d39510": {
-            "value": 1
-          },
-          "7e701c0102dc6a606d9798f799cf85589e15a61f493e88fefc8692ae00045f32": {
-            "value": 1
-          },
-          "f2ad9266b7e340f5256953fcd13cd35446dcc21e6069d7d8ff9970c57adf87a5": {
-            "value": 1
-          },
-          "1b69d9c2996ace4412cf091e4d59b9bc1d39dbb57849fa870588c4b477ad469a": {
-            "value": 1
-          }
-        },
-        "skill:0": {
-          "6dd355e44d47bef6237f808d3a04ab29fdd98e44948a26569472aa5c1d573acc": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "368078c014938efea021502ae2d709aa0f9ac89dd0e3ff5b4046a50c4242b487": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "f3370d2643936189beb53f4c554ea8febc80c2fb061be5fe5a64cdbe4ee2a507": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "37f184acec97e6cd508bf9a48e935968e3d221adbeebe83f6b19925b53cc5f35": {
-            "value": 30,
-            "name": "Dew Tap"
-          },
-          "e6e5ef8bcfa4bebe16315f6d72302768f319b0b35cb80a6bb0576f4e7a43a654": {
-            "value": 30,
-            "name": "Dew Tap"
-          }
-        },
-        "chargeValue": {
-          "1c71ddaceee8de0eef03a3474dd266d39c5f6369705de9ba2689a522bacfe291": {
-            "value": 1
-          },
-          "514368670d95c64ae7ac7a73ae2aea8e7642d2904959000f09e6ebbfd10218d8": {
-            "value": 1
-          },
-          "749d8e2bb105e1b9a5088570a5f246ea13e95b6e731b9e9173f669bbbb2875c6": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "BS-030|07b197cc8a0e3874f4002bcda67366e7679a697f733f91b31ff176124c2665b7": {
-      "code": "BS-030",
-      "revision": "07b197cc8a0e3874f4002bcda67366e7679a697f733f91b31ff176124c2665b7",
-      "facts": {
-        "summonCost": {
-          "a3978898a0114cd0cd6b15d6272bc033e1539f81b15936908ce25491a62327e3": {
-            "value": 1
-          },
-          "7a7fe52ec533921427f26f520ac03f05c4713a8ee8968dd86154e5787c771a5e": {
-            "value": 1
-          },
-          "e92c76a9ec14f4bbed8da03a208418c79b15d46cb659997c1639a756f15503ed": {
-            "value": 1
-          },
-          "5ae855f1a3acf07537dd0d8fb704f209436e9d6e3852a1d0728df2a66092eb1e": {
-            "value": 1
-          },
-          "db4f5630ececd8f75cb4b77e15b6c40d12b314bef2e4b5db1573c6f8c6b8ed69": {
-            "value": 1
-          },
-          "73a3ebd311f7217b6165a97f45395328548e6628f0b2dc0680d911f892e25b3f": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "560815f59108c63f79b8a2b175f366e06f70e5bc763cf75a6471df9527349c7d": {
-            "value": 90
-          },
-          "20793dd42eee5fde9eb29b4d39943b4b35f9a867550f36d120e83cdcd5bafbdc": {
-            "value": 90
-          },
-          "df074c0b0d516a38fd42725bd1c193425f2160646950061e710f384720cba645": {
-            "value": 90
-          }
-        },
-        "chargeValue": {
-          "f58a1a96fd565c1d82f01b33a06f3e908e4181600d193c5d730d999dd88262b8": {
-            "value": 1
-          },
-          "18dd7b4e996fbc83cb8f9cfa5614f680e64174f46ea94363c505838fd0efe28d": {
+          "2d7bbe0b4c5f74cc6330d31f1380a0da80cca0cf1235e177850ead996cdbf4d0": {
             "value": 1
           }
         }
@@ -1793,330 +2600,164 @@
       "code": "BS-032",
       "revision": "b237c30673d45a42e1c7dcff2ddd668cd15e19fd43a14fff9e91c38df6ac8613",
       "facts": {
-        "summonCost": {
-          "a3624e781fbfe14a86fe60398fa5328297136dbfbf04aa282257987ef8b03795": {
+        "chargeValue": {
+          "f760614f7fd4dabb3b7e730c037232b6d421c092a9f4cf1b9b0b9004c082668b": {
             "value": 1
           },
-          "5e1fc97a06d04777ead7981a0e2c341aa53420e932147447f15ac97157b4b39a": {
+          "3b29e29ef731c9aa80129d527048148cda28742ab48d3d0e92d2bfb932762b84": {
+            "value": 1
+          },
+          "df9567e2424523529eb5b74fa011479fc95688a1bdb50b4bb109334d6af5658b": {
+            "value": 1
+          }
+        },
+        "summonCost": {
+          "680843a82c2c504c6c097f8b8eaa4d1cdf9c9b9a7ce3b062b1af88df809fbc30": {
+            "value": 1
+          },
+          "21edff173d3386a7426aa3f4cebb4b5901c6c1eec2b6c967beaa5124d150835a": {
+            "value": 1
+          },
+          "4e74fee52ea4dc0bbec2bb7e54776a6e0c50c329bc4941b03116585f2a538bc5": {
+            "value": 1
+          },
+          "e2b0446d47e07808c02450c59fab5dc3f014da3a32645165c4462fc93adc3d55": {
+            "value": 1
+          },
+          "99189877199f32813866ea13f3b0459251bd9409f71eac448c0014bee6c20980": {
+            "value": 1
+          },
+          "2ab8f74e737c55d57c5ba44067550acffd007742cc3f7d94b717cde757492fac": {
+            "value": 1
+          },
+          "a96c6c2d0c1a3d556726f8ffb2d2dbafe53041b72b367878f1e037a0c8a834c8": {
+            "value": 1
+          },
+          "1f6a8ed7e6bc20252a26d8d421f9134280cd4f96be669ce513ab17e99352c093": {
             "value": 1
           }
         },
         "maxHp": {
-          "6774e98361dac9afe5380c053967568d79b0dd66169c0d863b7a1cd393dfbe04": {
+          "8c8609f6fa1426ebc911c0cf067c6e54d2cd7e323b9901457ae16b9c24808afa": {
             "value": 80
-          }
-        },
-        "chargeValue": {
-          "8f56dbd108a2430d75870d740f0a2d82b3770db5ab9b1cfc20fdf38470c3eb5a": {
-            "value": 1
           },
-          "a05490963f3e88369333d5ed5fc1db906ad50d2969114842d62e7a2c4e963ad0": {
-            "value": 1
-          }
-        },
-        "skill:0": {
-          "f7210357ffcafbec7b69db5e3d44b714182317918d5932695684847dba249647": {
-            "value": 40,
-            "name": "Sunny Zoomies"
-          }
-        }
-      }
-    },
-    "KGR-060|a15d6aab2d7351362c4cd0c78fba5d85bd56eb75ea0cd73fb489cdaa94ea298a": {
-      "code": "KGR-060",
-      "revision": "a15d6aab2d7351362c4cd0c78fba5d85bd56eb75ea0cd73fb489cdaa94ea298a",
-      "facts": {
-        "summonCost": {
-          "6f8fb3139808ab3a39bf933e386af4562d185494ce4129ad452e80cb831c4008": {
-            "value": 2
+          "fbb67df720fe775a39827f4964f6013f602cf3540982f3ee9196457d0de17850": {
+            "value": 80
           },
-          "f3b23b341b1d86b55d340f1c5bf189d75cdf3fdbb74ed078d8f0b1567081c069": {
-            "value": 2
+          "3c27b6e5dfe14f344ab5f496af51eb859d6954d837b0c66cef5fb7a4ea542e0f": {
+            "value": 80
           },
-          "a436ed8935bf9480838a39b75ffc94c640bdae15d076a830a6b47be9b923a4fa": {
-            "value": 2
+          "abd8f42d2b19a5d7754a0073d93d43435133c0f56616f8cd4b35a8398b104676": {
+            "value": 80
           },
-          "f7d15716ada98523d315d3561badaf518531937b2751df0a8c9e284baf622e21": {
-            "value": 2
-          }
-        },
-        "skill:0": {
-          "79baac51595dc98ee4a4b843f9a7c762cdecaf2e82a7b65124cbac6d5350ecb1": {
-            "value": 80,
-            "name": "Violet Arc"
+          "4e2bed6123c5c7f24eb91c23df9d525b670ee01538739ea69e1b99f15a0e8eef": {
+            "value": 80
           },
-          "e84991fcd5072e2302d811af62acd873a5b03d0251016efc1990d3bdc64cdf98": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "c30ceade552281402d8a86e4a7cebdfd1d593b3263259f2fbddc294397acc2d0": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "1dbc33aa10a5371aac6a7b09225ac4968cd1decb65b3747bca9e95039cae09e3": {
-            "value": 80,
-            "name": "Violet Arc"
-          },
-          "0b20b2511b101be80bbe98044e1e0d44d2b80ce85788fa1bb67a07a92ac3f205": {
-            "value": 80,
-            "name": "Violet Arc"
-          }
-        }
-      }
-    },
-    "BS-038|a9613361666623de4df28c7e09656115e75326f859760b55b1c9714514fc40ad": {
-      "code": "BS-038",
-      "revision": "a9613361666623de4df28c7e09656115e75326f859760b55b1c9714514fc40ad",
-      "facts": {
-        "summonCost": {
-          "4414cc4c0ae869847648722227bd2c2c6e0b38fd0e8c18f5318d0e90c8d51f22": {
-            "value": 1
-          },
-          "1cb68de44d3a87e4c9de6dac6648a513554b5e611b25746ed280fccc74baebb6": {
-            "value": 1
-          },
-          "70c67d5a1f7c8c18b0de93356cefb77f8d40feee938627c12c79e9f0cac11b92": {
-            "value": 1
-          },
-          "36be833d08fa0ecb10ae8b93829cce5fbf6a1a55e8be290bc90f30dd26cef764": {
-            "value": 1
-          },
-          "44725cddbacf81e9e8fc97c9c12693921a6e9aed7b70def222548c74b715c6b4": {
-            "value": 1
-          },
-          "0392f7fff63fe38ad99877cd8b95d8461810e2a9affb0d4db674dfefae5712a4": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "826c68e02e6281c3f77712cfa755d291f54404f379637ffc99435cc75a048044": {
-            "value": 90
-          },
-          "a2071bbc1100b7f306c722f4558ac5d560bd4742ed3b4180e49606a2bab0976e": {
-            "value": 90
-          },
-          "a013c919879f4fd4e3c094712296ccb955f175177efd0fa2a681d68f149415e7": {
-            "value": 90
-          },
-          "8c312d6114078dfcbe5fd73171b462721455f3b15549677d6f7d9381ad33d1e0": {
-            "value": 90
-          },
-          "42c6f43931fe8772a4ad30772e537fa07708fa49af9d284074689bf0f4462704": {
-            "value": 90
-          }
-        },
-        "skill:0": {
-          "77aee5fb836a7e8438fe8b0ae8456d29f8e34353b065b4b29b6d4f7d75dd2476": {
-            "value": 40,
-            "name": "Cozy Nap"
-          },
-          "8603e2ff825ea292595674ecaf519239f5d983bf875b510cad4790b6da87c179": {
-            "value": 40,
-            "name": "Cozy Nap"
-          }
-        },
-        "chargeValue": {
-          "5bb9b303bafe6c2a0fca9a68101064dfc290c7e34298461a25fcad0b8072f4c3": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "BS-050|278b379686c7088fefd5474e580d853ecb67d9c9a6751d5157bfb9b4145f9b41": {
-      "code": "BS-050",
-      "revision": "278b379686c7088fefd5474e580d853ecb67d9c9a6751d5157bfb9b4145f9b41",
-      "facts": {
-        "chargeValue": {
-          "f66646f17438aa3e27b95772565a576b62b52384984932dfa576541e28d7afcc": {
-            "value": 2
-          },
-          "6b0a27103d61f83cfeea6fa16fb4e3467361db95bd2150dfeaac53e69adfaf5b": {
-            "value": 2
-          },
-          "6ea2a8f338fe94bf4060e55ce11049b2060824bd0e1081dc578bacc0a18de340": {
-            "value": 2
-          },
-          "abd28233712bcd7bd709573d3a72566ee6c50ffe57d2ff57e9cbafe9d1f0d6e4": {
-            "value": 2
-          },
-          "c142896955f83fe670acce1da03830c89ac594db434dd8aeb9af8f5f7f956dea": {
-            "value": 2
-          },
-          "fc1f07a59160c5d4527e7c20313729ca1135c2a0615940144047e13ee7630ff1": {
-            "value": 2
-          },
-          "237c920045eeb6127567f6440431c927013e12214cdc111451a4830f2b51a11e": {
-            "value": 2
-          },
-          "44d75581f30a9dad0d670db74df6a135248d7645c04384be4b6b34b8df70060d": {
-            "value": 2
-          }
-        },
-        "summonCost": {
-          "526ff268a6911d691d2ad0dc22bd9a72304f35cfa914e02bf0f8a32993b65dd9": {
-            "value": 5
-          }
-        },
-        "skill:0": {
-          "fcf86cd478e4cd78721e228f8d091c0c82c6b3bcee97215aa4043ce8b0cbb056": {
-            "value": 100,
-            "name": "Cozy Nap"
-          }
-        }
-      }
-    },
-    "BS-033|e3f6c7931ffea526bed1fa5b5df98a7c55e004cc4d95b47bbe6d0ec723a50e65": {
-      "code": "BS-033",
-      "revision": "e3f6c7931ffea526bed1fa5b5df98a7c55e004cc4d95b47bbe6d0ec723a50e65",
-      "facts": {
-        "chargeValue": {
-          "3b3128ebf52e72a43924819b0b0628ec4c7fff0bd19fe1c7573f428704f1d3a3": {
-            "value": 1
-          },
-          "9b239b330c760b25b0e61c62725107f860cc2d72ef2868a9f4cd0fbe5579986b": {
-            "value": 1
-          },
-          "bee488ff9564b62d7e223d5cb15a8474b291c547e4b2c58ffa7e4b9d28843618": {
-            "value": 1
-          }
-        },
-        "summonCost": {
-          "b277a94b9ebd5e59ec9bd5a4c32b1b4b77df1ccc07b165490c85a961b1143ead": {
-            "value": 1
-          },
-          "7c00a7ad2c076da715cdae61d10157980b0c5f5fb657e7d6e36813941fc35e11": {
-            "value": 1
-          },
-          "fd21cfe9173e4f2284288ca2cde06c04fcc9f1c0c9f9bbedfbd56df8a9dfbe1a": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "127443c3f227ed78b709ed38fee23004f84232d000809b125759a86b2db3513f": {
+          "e128973309ee7754af2c6bf7b5b7b4755ae9549db2bece8a71473bfb6a90dcaa": {
             "value": 80
           }
         }
       }
     },
-    "KGR-056|ec14690e8a0b7e530851aad13d121148b2fbcd80facebf107ab1bcb21b5bc0b3": {
-      "code": "KGR-056",
-      "revision": "ec14690e8a0b7e530851aad13d121148b2fbcd80facebf107ab1bcb21b5bc0b3",
+    "KGR-010|583f88e3b9d8f6b135295bdafd1acb785fbd64b1da0565864a0b82511bcea425": {
+      "code": "KGR-010",
+      "revision": "583f88e3b9d8f6b135295bdafd1acb785fbd64b1da0565864a0b82511bcea425",
       "facts": {
         "summonCost": {
-          "469f91fe65d9b3ddb3bd2b108e73b1c62ca7dd3c4b01f61064c678c92fc49b50": {
-            "value": 1
+          "224be37d7adf4ef063791b9e515e778ab5b0869c4977369d8a1c6b523e4e82c3": {
+            "value": 2
           },
-          "33767e5e7e5127d6c900a482ae1ded6bdc98dd31e27c9286c547d031f4adb444": {
-            "value": 1
+          "c4f664a6b6a6eb8eda42c4afbc9d02147e54a6c4e48d7f162d65e30a6e39da31": {
+            "value": 2
           },
-          "0890c90c7f0fc1d1947222c6bb206a0b3e843e38b5ce689bb05c1407fccd1a9a": {
-            "value": 1
+          "a04cd87cf89204849c994768d7dafe98529d87e3ad812ce4efc687825c54e867": {
+            "value": 2
           },
-          "a0b02a82019bc4c4f8b624a332349bec301675fa31f93b009bd0b89402adb090": {
-            "value": 1
-          },
-          "e4b31a94aac3a065293620a9c3e0587d33774743475a192e414b22a89b7ecf00": {
-            "value": 1
-          },
-          "a00001ff1c874080dfae83ec9fa4c30ea82ef43473401c86de559683140138e9": {
-            "value": 1
-          },
-          "b7f88fec789cadc60a243841ecff4b132fcea39187f37a75a95a5295e44833af": {
-            "value": 1
-          }
-        },
-        "skill:0": {
-          "978a72d936175795020124779de378d7ea6323ce988830b3c6e189a93840e296": {
-            "value": 70,
-            "name": "First Cut"
-          },
-          "dce0ec17b089e16cbe97f634a4f9ccfae6df35ed0d43a679ffe0539e996bb8d6": {
-            "value": 70,
-            "name": "First Cut"
-          },
-          "e5eb1a2952f485116b1dcf02a93dc752f70d73394a30f943b4f84a8fa1964ff8": {
-            "value": 70,
-            "name": "First Cut"
-          },
-          "6647a359be614fdc546b83b8021cf5b67eca995306d6afb05179600cdfcdc558": {
-            "value": 70,
-            "name": "First Cut"
-          },
-          "0cfc72731999b882c88075748e0b7db54a42bbd3ae027c679f94753232988a69": {
-            "value": 70,
-            "name": "First Cut"
-          },
-          "214b1cbf28ea4d3947600a1c03538f20e505baf870644d35525734d92b3bd1f8": {
-            "value": 70,
-            "name": "First Cut"
-          }
-        },
-        "maxHp": {
-          "58ac9f956f54234abff1ea5e2c67bcb7b6de6438f7c88c7f64bb37a2ec1e9e6b": {
-            "value": 70
-          },
-          "8cc6a1ab9efaf73e907b09a1528f8ee952fa310deefb42446f93244a15307cb2": {
-            "value": 70
-          }
-        }
-      }
-    },
-    "OSH-064|03c712c2e117e33c9ac392dad76d8575d2f8128186bd01d8d02798664bbd9eda": {
-      "code": "OSH-064",
-      "revision": "03c712c2e117e33c9ac392dad76d8575d2f8128186bd01d8d02798664bbd9eda",
-      "facts": {
-        "chargeValue": {
-          "bd8af87617bd6f4d479070ccf9e08e61013ade7cae4897be14ccb6a292c6b822": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-018|f3889fe073b15887cb9a4951755d2d400140d10c0e6115a643c03713f91af32e": {
-      "code": "OSH-018",
-      "revision": "f3889fe073b15887cb9a4951755d2d400140d10c0e6115a643c03713f91af32e",
-      "facts": {
-        "summonCost": {
-          "e6303a119444a5f66712877d0b5fe15412a0a20d43e5dfa52be6197430ccaf55": {
-            "value": 1
-          }
-        },
-        "maxHp": {
-          "32296da95493ac4b619b5dbe498180f272134694013e839635c86c541ef848f7": {
-            "value": 70
-          }
-        }
-      }
-    },
-    "OSH-078|84cb3db4bd380c3084c58d6337a83cb27e8c2fc7640d51e6f955933218e3d7d5": {
-      "code": "OSH-078",
-      "revision": "84cb3db4bd380c3084c58d6337a83cb27e8c2fc7640d51e6f955933218e3d7d5",
-      "facts": {
-        "chargeValue": {
-          "99ded3ed6a5076655683dd6198c5e4f2f661ba0831ecbaea64afae07aa800f3c": {
-            "value": 1
-          },
-          "5aea056d399cf67512d2cbeae56d9ce8d4d426605e6ff028563d4a9161983b38": {
-            "value": 1
-          },
-          "a30e09915afd9b4daddcbed4f287188d3015d81b31b78c74a1925a04f5179aec": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-047|81d8e29032626e99be23fe64a0de099579624582d3ebc7fbce0ccb3e0f3afb2f": {
-      "code": "OSH-047",
-      "revision": "81d8e29032626e99be23fe64a0de099579624582d3ebc7fbce0ccb3e0f3afb2f",
-      "facts": {
-        "summonCost": {
-          "3aa5fd659c090644f6b76f7ac9779769cc5af8b19253c1b483dc6f08df9c6fba": {
+          "b1319beb74c2bc98052087ce007ff5c195d9925c1438059721db542644452d74": {
             "value": 2
           }
         },
+        "skill:0": {
+          "34a990084b327dd34a8df3fe7bdc6848350c539ea803da27ad6a67ec96eb3ccf": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "b990fc9f8dc638242c09ce1c7c8c7163a9dcce2d16f1da904c8a7ea47964c42d": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "6d036a2b93596ba2dbf2823de0ad2afff7294ce70cf26dc6cbc4e2b702ec7ccc": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "31223776e7f133ac773c2f8df36c90045e572dce424c8c516014906692deccaa": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "faedfd0d00439154bdb95f6f5df31a57d1e2e9163dc042cf5724a4dd838a53af": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "206ef541dd756a12419bafcbf916363fd59ff25a9886372bb20dd41840cc4d47": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "5bbae12d417909c0a78fde3b0f7e0bf3b41fea208f19a6e33999a0d5a068bebe": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "faf64536b42557cbf231d835fa088ffe5c9b7c2d3a2f642edd8286ae1d2d213d": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "2507c67127cf416d8a98957103a1da9b6ebc63fc2911d8bbaa3cb7531a30cd55": {
+            "value": 80,
+            "name": "Sun Arc"
+          },
+          "8c11c0e5e6ab0b0d07f51c747e4f0bd6604ac52c3dfc07dfe60183b2f9696b67": {
+            "value": 80,
+            "name": "Sun Arc"
+          }
+        }
+      }
+    },
+    "OSH-012|19d1acc908e302282dcdb932d9d96e7f3f9818289340b3244a3d9d9f8e2488a5": {
+      "code": "OSH-012",
+      "revision": "19d1acc908e302282dcdb932d9d96e7f3f9818289340b3244a3d9d9f8e2488a5",
+      "facts": {
+        "summonCost": {
+          "23f1f943d211ab65c686fd2351b27bc2f72b06db5d7bc33679f40f8794f632e6": {
+            "value": 1
+          }
+        },
         "maxHp": {
-          "284ec98f037523f7d5101bd67688e2e9ea4da5657e0785f003f01e4c5a0eff10": {
-            "value": 80
+          "8b40c623ee2b63cb6b20efd53acaa95daf259328dc5c5d797aea80bdbed929af": {
+            "value": 90
+          },
+          "2636d90fae076af21b8595eac0dc3ce9b9c127de5f37a7c20109e7c9bd7df7a9": {
+            "value": 90
+          }
+        }
+      }
+    },
+    "OSH-034|7b0c846ef95f9e6ab868587538611cc2e0ae6534995e057670c707f0eb7b5bad": {
+      "code": "OSH-034",
+      "revision": "7b0c846ef95f9e6ab868587538611cc2e0ae6534995e057670c707f0eb7b5bad",
+      "facts": {
+        "chargeValue": {
+          "04f23dabad8a43694be17efe4d94bcf5393bef099cd6025b4731fb070286ccff": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-097|b3a7e76e31448db2345fd21115ee58e03ae4e07843cec179d05748973fba2a1a": {
+      "code": "OSH-097",
+      "revision": "b3a7e76e31448db2345fd21115ee58e03ae4e07843cec179d05748973fba2a1a",
+      "facts": {
+        "summonCost": {
+          "a13eb1a49c268a2f02cdc6492e10eab68e28f09c05afc27ab685f04c9f4e9f2a": {
+            "value": 1
           }
         }
       }
@@ -2126,106 +2767,91 @@
       "revision": "4db6036894a688bbef539ec66687e9d80b39998de4eea541bb0ff123a37a18a8",
       "facts": {
         "chargeValue": {
-          "2bc9f1834bd6ac27954ee8ccf909b53577942a8e7e3b9d250c3e01043ecc1b63": {
+          "2b01ec409300064b57054bc91b58f27361108a37a749370c350762f28dc13960": {
             "value": 1
           },
-          "b100ab3a92ca49919f7be156be4a7223cbfd7720aa2f0cca1397303e3ddbe3a3": {
+          "f3affa9b225619982c16e382711ff9d359b5906d7836439fedd0ed85a5d8359e": {
             "value": 1
           },
-          "0da7f6a2617ddffb0f37e503eefe103bcf404846c9153ac7005d9f03e2937fc5": {
+          "e5ce1a43ad82ad62de70cce0e23666aa2c5f83b65c5e8cddc558f727a060f27f": {
+            "value": 1
+          },
+          "dbb36db284d6e483df3c2ed7fb1937f95dc0f5a0246a1fe5235af19411af68b8": {
+            "value": 1
+          },
+          "eb19dd4379013bee5289028a7332d3d27e260b16cb02f37d2f6ef6e26eb67f51": {
+            "value": 1
+          },
+          "42027aa712493c123d3ef739a722c6ed73ceac588b84cb90c2f6cc643e67a26d": {
             "value": 1
           }
         }
       }
     },
-    "OSH-079|3169446c5f35d0f5c0c8dd2a765ac6a2f26e2e31e757f813cc36fca533f9dc60": {
-      "code": "OSH-079",
-      "revision": "3169446c5f35d0f5c0c8dd2a765ac6a2f26e2e31e757f813cc36fca533f9dc60",
-      "facts": {
-        "chargeValue": {
-          "50790fd0cb36041d355f468c850eeed87b6eeaf7ef7cf3d38b93912c409bb08a": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-040|014957e508f53e6c0ce4ad025f7cf6c865171b4d977307116fa6de2c15f5f0b7": {
-      "code": "OSH-040",
-      "revision": "014957e508f53e6c0ce4ad025f7cf6c865171b4d977307116fa6de2c15f5f0b7",
+    "OSH-032|ce5b0f1fa1e5f5e75923195d76a8e28d52c0c2ec85b3b665ab87440416dcfe87": {
+      "code": "OSH-032",
+      "revision": "ce5b0f1fa1e5f5e75923195d76a8e28d52c0c2ec85b3b665ab87440416dcfe87",
       "facts": {
         "summonCost": {
-          "c617d7d3dbc5ecc88bd935fe4434b1fba0c8a928ddf6ee2802852fc765990b54": {
-            "value": 2
-          },
-          "97b25df00ac92b95dd493c38356f2941f430cfc0b614e060b1addf8623c1d1b5": {
-            "value": 2
-          }
-        },
-        "maxHp": {
-          "5fd4f387862a056c38ed5ab7b1c4604550e678b40e103eff8c30e9cf4ecaff84": {
-            "value": 100
-          },
-          "007714bef3c3720cee56a27fd9f6cad78a2afda13fe6ab4c47bdcd07bf03221a": {
-            "value": 100
-          }
-        }
-      }
-    },
-    "KGR-064|5af29b87146216bc4ce5d635fefb6ca682a293289056a4da1ea441eafdd7f14b": {
-      "code": "KGR-064",
-      "revision": "5af29b87146216bc4ce5d635fefb6ca682a293289056a4da1ea441eafdd7f14b",
-      "facts": {
-        "summonCost": {
-          "2848f18682d8e0bcd3aa3a33cbb3e0b2893edc1261c0b60dbd0e622a64e3b1ba": {
+          "da3328403c85cd8d97ceb5ed646402b5c5ddaf49fdf4a854f1db9629bff9dbe8": {
             "value": 2
           }
         },
         "skill:0": {
-          "9503d147d1c768b154645d52fb86eccaac4525ba26e8561cfcb8b0329ae5e6d1": {
-            "value": 80,
-            "name": "Violet Arc"
+          "5604261bbe8e5b7858ba449bd1e0bb2ee4d8ec3d3796cc5f1e8e63eada14ca22": {
+            "value": 70,
+            "name": "Star Spell"
           },
-          "f56d6d80f207a11849c25513a687083293176eedafe49ef817c6f720a4bfd2e0": {
-            "value": 80,
-            "name": "Violet Arc"
-          }
-        }
-      }
-    },
-    "OSH-096|4d2ef6a19e5a1c53ee739f66d4a6bccec73d01b579e9a6bfab5db726bccbe095": {
-      "code": "OSH-096",
-      "revision": "4d2ef6a19e5a1c53ee739f66d4a6bccec73d01b579e9a6bfab5db726bccbe095",
-      "facts": {
-        "summonCost": {
-          "8a0d11daac6851d75dc77b75945667476663bdf2159ebc6ac95c6d40bf58acab": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-065|67fcdcbfc244790dad58ef701629d1323cee31f2d061eaf1a98635fbd2b70a1e": {
-      "code": "OSH-065",
-      "revision": "67fcdcbfc244790dad58ef701629d1323cee31f2d061eaf1a98635fbd2b70a1e",
-      "facts": {
-        "chargeValue": {
-          "e50660f677d38d6a8c6eff4a1dd18227d69c9eeb4fd2a1f3003464f82b9f0093": {
-            "value": 1
-          }
-        }
-      }
-    },
-    "OSH-026|cd97bf77b7a37dccad84d5848a93d89746ac46a03fd382190232b7feb5291c05": {
-      "code": "OSH-026",
-      "revision": "cd97bf77b7a37dccad84d5848a93d89746ac46a03fd382190232b7feb5291c05",
-      "facts": {
-        "summonCost": {
-          "b8232cb5f6e08526ed23bf22d170a73d523707bed254c8a0e889b5fff09735dc": {
-            "value": 1
+          "dcd03162b8a0b39c0d6b0b2360a071e512a62a54612caa0420134d000e0f2c40": {
+            "value": 70,
+            "name": "Star Spell"
+          },
+          "fe7d96bb61a910a4f113fa74b5e0a451de5a2d7ed0914e66b7069f277fc0a904": {
+            "value": 70,
+            "name": "Star Spell"
           }
         },
         "maxHp": {
-          "09828b5c16402ad6432afcdc7ef5e49125a082cb4f91423c31d0862a8c958034": {
-            "value": 80
+          "43d0de3bf05556f1b81a40c4a9398d01151b7737cdccf923fe3d12a2f304e9fb": {
+            "value": 90
+          }
+        }
+      }
+    },
+    "OSH-113|88593ab3fcea2abed897feb71ff0877901a4adc3c48924903f1e1bd66f4ba313": {
+      "code": "OSH-113",
+      "revision": "88593ab3fcea2abed897feb71ff0877901a4adc3c48924903f1e1bd66f4ba313",
+      "facts": {
+        "summonCost": {
+          "b8a628c03543aa5cfbe47113f1a3a771558b19f74d19d702d5d7cc2dc15f6fdd": {
+            "value": 1
+          }
+        },
+        "chargeValue": {
+          "9b141229f9bb5401bda21d0b8cba81e4de666ecf23392ab4dbc25cded915c932": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-029|e8d0786da4e538e11fa0710162932ef27006e4e95a537d3d5e9c92728c90d8ed": {
+      "code": "OSH-029",
+      "revision": "e8d0786da4e538e11fa0710162932ef27006e4e95a537d3d5e9c92728c90d8ed",
+      "facts": {
+        "chargeValue": {
+          "eb203a75fd77a85ac788712b308e64e42c435e2e3e8b7121426621d7f59aced1": {
+            "value": 1
+          }
+        }
+      }
+    },
+    "OSH-088|45f20dcccdab5bafb517c6ee5f61d97c0df979e5b26d909a964905a44bd6af47": {
+      "code": "OSH-088",
+      "revision": "45f20dcccdab5bafb517c6ee5f61d97c0df979e5b26d909a964905a44bd6af47",
+      "facts": {
+        "summonCost": {
+          "57c32b2c12556b7fd98fce5e05e0bd36987dc4ffbda6d0bc6926c7ab25e22638": {
+            "value": 1
           }
         }
       }
@@ -2235,13 +2861,14 @@
       "revision": "8a8d957b643fdbe96245411f153c9638eb05faaf47f91856ed5f46e5d7d5d2e0",
       "facts": {
         "summonCost": {
-          "98e0d65c4180234f09bcf068b286dea9cfe4bd8a6e68de6f74924091f32b2409": {
+          "aefd203da1b257896177ee7d0398a416505c8e2fd6ece7f98606afb51dea5e63": {
             "value": 2
           }
         },
-        "maxHp": {
-          "802c7d389c988c4277b9aea160103e1277570b7458c342023b33010ee59139d8": {
-            "value": 90
+        "skill:0": {
+          "9ca7c0dbe387e56bef3e917c76ac62a36c2586df7ca4023325ce0157c062baed": {
+            "value": 70,
+            "name": "Star Spell"
           }
         }
       }
